@@ -12,33 +12,30 @@
     <create count="10" type="nebulas" nebType="2" startX="61030.0" startY="0.0" startZ="64205.0" endX="61030.0" endY="0.0" endZ="64205.0" randomRange="2000" />
     <create count="10" type="nebulas" nebType="2" startX="7429.0" startY="0.0" startZ="42657.0" endX="7429.0" endY="0.0" endZ="42657.0" randomRange="2000" />
     <create count="10" type="nebulas" nebType="2" startX="30569.0" startY="0.0" startZ="52299.0" endX="30569.0" endY="0.0" endZ="52299.0" randomRange="2000" />
-    <create count="10" type="nebulas" nebType="2" startX="55785.0" startY="0.0" startZ="91606.0" endX="55785.0" endY="0.0" endZ="91606.0" randomRange="2000" />
-    <create count="100" type="nebulas" nebType="2" startX="23078.0" startY="0.0" startZ="72768.0" radius="12670" randomRange="4000" />
+    <create count="10" type="nebulas" nebType="2" startX="74668.0" startY="0.0" startZ="91160.0" endX="74668.0" endY="0.0" endZ="91160.0" randomRange="2000" />
     <create count="30" type="mines" startAngle="-140" endAngle="10" startX="38505.0" startY="0.0" startZ="65129.0" radius="10000" />
     <create count="30" type="mines" startAngle="-100" endAngle="50" startX="31756.0" startY="0.0" startZ="46069.0" radius="10000" />
     <create count="30" type="mines" startAngle="-180" endAngle="-30" startX="40581.0" startY="0.0" startZ="83745.0" radius="10000" />
-    <create count="150" type="nebulas" nebType="2" startAngle="-110" endAngle="10" startX="7652.0" startY="0.0" startZ="87898.0" radius="38506" randomRange="5000" />
-    <create count="150" type="nebulas" nebType="2" startAngle="-110" endAngle="10" startX="3647.0" startY="0.0" startZ="57713.0" radius="38506" randomRange="5000" />
+    <create count="30" type="nebulas" nebType="2" startAngle="-110" endAngle="10" startX="70709.0" startY="0.0" startZ="99517.0" radius="38506" randomRange="5000" />
+    <create count="20" type="nebulas" nebType="2" startAngle="-110" endAngle="10" startX="-6627.0" startY="0.0" startZ="35668.0" radius="38506" randomRange="5000" />
     <create count="30" type="mines" startAngle="-120" endAngle="30" startX="11360.0" startY="0.0" startZ="31755.0" radius="10000" />
     <create count="150" type="asteroids" startAngle="-110" endAngle="10" startX="5575.0" startY="0.0" startZ="95241.0" radius="70552" randomRange="10000" />
-    <create count="60" type="mines" startAngle="-20" endAngle="320" startX="82411.0" startY="0.0" startZ="15438.0" radius="6000" />
+    <create count="50" type="mines" startAngle="-160" endAngle="80" startX="82411.0" startY="0.0" startZ="15438.0" radius="6000" />
     <create count="10" type="nebulas" nebType="1" startX="23078.0" startY="0.0" startZ="72991.0" endX="23078.0" endY="0.0" endZ="72991.0" randomRange="2000" />
     <create count="3" type="nebulas" nebType="2" startX="55266.0" startY="0.0" startZ="62830.0" endX="58455.0" endY="0.0" endZ="63423.0" randomRange="500" />
-    <create count="5" type="nebulas" nebType="2" startX="79485.0" startY="0.0" startZ="95173.0" endX="57509.0" endY="0.0" endZ="41051.0" randomRange="15000" />
-    <create count="3" type="nebulas" nebType="2" startX="52967.0" startY="0.0" startZ="87453.0" endX="55340.0" endY="0.0" endZ="90123.0" randomRange="500" />
     <create type="neutral" x="31607.0" y="0.0" z="30271.0" angle="282.7" name="Reservoir" hullID="7714" />
-    <create type="genericMesh" x="82485.0" y="1.0" z="15735.0" name="Burin Gate" meshFileName="dat\TSN\USFP\TSNGate.dxs" textureFileName="dat\TSN\USFP\TSNGate.png" colorRed="1.0" colorGreen="0.5" colorBlue="0.0" />
+    <create type="genericMesh" x="82485.0" y="1.0" z="15735.0" angle="0" name="Burin Gate" meshFileName="dat\TSN\USFP\TSNGate.dxs" textureFileName="dat\TSN\USFP\TSNGate.png" colorRed="1.0" colorGreen="0.5" colorBlue="0.0" />
     <create type="neutral" x="85971.0" y="0.0" z="27750.0" angle="39.1" name="Flow Control" hullID="7714" />
     <create type="neutral" x="34055.0" y="0.0" z="72249.0" angle="121.4" name="Communion" hullID="7714" />
-    <create type="genericMesh" x="22782.0" y="0.0" z="72917.0" name="DEATHSTAR*UNKNOWN*" meshFileName="dat\TSN\USFP\marker.dxs" textureFileName="dat\TSN\USFP\marker.png" colorRed="0.0" colorGreen="0.8" colorBlue="0.0" />
-    <create type="genericMesh" x="27528.0" y="0.0" z="27453.0" name="SAND-PLANETDisentis" meshFileName="dat\TSN\USFP\marker.dxs" textureFileName="dat\TSN\USFP\marker.png" colorRed="0.0" colorGreen="0.8" colorBlue="0.0" />
+    <create type="genericMesh" x="22782.0" y="0.0" z="72917.0" angle="0" name="DEATHSTAR*UNKNOWN*" meshFileName="dat\TSN\USFP\marker.dxs" textureFileName="dat\TSN\USFP\marker.png" colorRed="0.0" colorGreen="0.8" colorBlue="0.0" />
+    <create type="genericMesh" x="27528.0" y="0.0" z="27453.0" angle="0" name="SAND-PLANETDisentis" meshFileName="dat\TSN\USFP\marker.dxs" textureFileName="dat\TSN\USFP\marker.png" colorRed="0.0" colorGreen="0.8" colorBlue="0.0" />
     <create type="neutral" x="61051.0" y="0.0" z="60383.0" angle="160" name="Immense Mission" hullID="7714" />
-    <create type="genericMesh" x="39766.0" y="0.0" z="34128.0" name="Chunk" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
-    <create type="genericMesh" x="30272.0" y="0.0" z="52076.0" name="Boulder" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
-    <create type="genericMesh" x="59865.0" y="0.0" z="64536.0" name="Rock" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
-    <create type="genericMesh" x="7726.0" y="0.0" z="42954.0" name="Hunk" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
-    <create type="genericMesh" x="55563.0" y="0.0" z="91532.0" name="Thunk" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
-    <create type="neutral" x="58085.0" y="0.0" z="85970.0" angle="70.1" name="Watchful Eye" hullID="7714" />
+    <create type="genericMesh" x="39766.0" y="0.0" z="34128.0" angle="0" name="Chunk" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
+    <create type="genericMesh" x="30272.0" y="0.0" z="52076.0" angle="0" name="Boulder" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
+    <create type="genericMesh" x="59865.0" y="0.0" z="64536.0" angle="0" name="Rock" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
+    <create type="genericMesh" x="7726.0" y="0.0" z="42954.0" angle="0" name="Hunk" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
+    <create type="genericMesh" x="74448.0" y="0.0" z="90867.0" angle="0" name="Thunk" meshFileName="dat\asteroid10.dxs" textureFileName="dat\white32.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
+    <create type="neutral" x="33837.0" y="0.0" z="48497.0" angle="200" name="Watchful Eye" hullID="7714" />
     <create type="neutral" x="33239.0" y="0.0" z="24412.0" angle="87.4" name="Formidable Mission" hullID="7714" />
     <set_ship_text name="Formidable Mission" race="Budron" class="Mining Platform" desc="Budron mining operation, apparently focused on transporting large volumes of dihydrogen monoxide gasses." scan_desc="Station is completely filled with phosphorous water." hailtext="We are not permitted to speak to you, strangers." />
     <set_ship_text name="Immense Mission" race="Budron" class="Mining Platform" desc="Budron mining operation, apparently focused on transporting large volumes of dihydrogen monoxide gasses." scan_desc="Station is completely filled with phosphorous water." hailtext="We are not permitted to speak to you, strangers." />
