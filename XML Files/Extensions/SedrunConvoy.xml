@@ -1,0 +1,208 @@
+{# Adds an eternal convoi of ships to Sedrun. #}
+
+{%
+  set ships = [
+    "22",
+    "93",
+    "25",
+    "16",
+    "27",
+    "09",
+    "39",
+    "49",
+    "59",
+    "88",
+    "84",
+    "37",
+    "94",
+    "19",
+    "34",
+    "81",
+    "13",
+  ]
+%}
+
+{% set main_timer_secs = 60 %}
+
+{# burin coordinates #}
+{% set burinstart = [
+  {
+    "x": 16903,
+    "z": 71734,
+  },
+  {
+    "x": 64918,
+    "z": 66750,
+  },
+  {
+    "x": 483,
+    "z": 54728,
+  },
+] %}
+
+{% set bx3=59787 %}
+{% set by3=0 %}
+{% set bz3=39114 %}
+
+{% set bx4=65114 %}
+{% set by4=0 %}
+{% set bz4=27966 %}
+
+{# sedrun coordinates #}
+{% set x1=80605 %}
+{% set y1=0 %}
+{% set z1=17855 %}
+
+{% set x2=51210 %}
+{% set y2=0 %}
+{% set z2=47816 %}
+
+{% set x3=33763 %}
+{% set y3=500 %}
+{% set z3=52089 %}
+
+{% set x4=22782 %}
+{% set y4=500 %}
+{% set z4=72917 %}
+
+{% set scan_descs = [
+"The captain is a staunch supporter of Clementus Sixtus VIII.",
+"The captain is deeply faithful.",
+"The captain has broken Prophecy in the past, and has a strong desire to atone for their sins.",
+] %}
+
+
+<event name="con_sedrun_bootstrap">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="EQUALS" value="1.0" />
+    <if_variable name="con_sedrun_running" comparator="NOT" value="1.0" />
+    <set_variable name="con_sedrun_running" value="1.0" integer="yes" />
+    <set_timer name="con_sedrun_maintimer" seconds="1" />
+    <set_variable name="con_sedrun_lastship" value="{{ ships[0] }}" integer="yes" />
+
+    <clear_ai name="Flow Control" />
+    <add_ai name="Flow Control" type="CHASE_PLAYER" />
+    <clear_ai name="Watchful Eye" />
+    <add_ai name="Watchful Eye" type="CHASE_PLAYER" />
+</event>
+
+<event name="con_sedrun_teardown">
+    <if_variable name="Sector" comparator="NOT" value="1.0" />
+    <if_variable name="con_sedrun_running" comparator="GREATER" value="0.0" />
+    <set_variable name="con_sedrun_running" value="0.0" integer="yes" />
+</event>
+
+<event name="con_sedrun_teardown2">
+    <if_variable name="Sedrun System" comparator="EQUALS" value="0.0" />
+    <if_variable name="con_sedrun_running" comparator="GREATER" value="0.0" />
+    <set_variable name="con_sedrun_running" value="0.0" integer="yes" />
+</event>
+
+<event name="con_burin_bootstrap">
+    <if_variable name="Burin System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="EQUALS" value="1.0" />
+    <if_variable name="con_burin_running" comparator="NOT" value="1.0" />
+    <set_variable name="con_burin_running" value="1.0" integer="yes" />
+    <set_timer name="con_burin_maintimer" seconds="1" />
+    <set_variable name="con_burin_lastship" value="{{ ships[0] }}" integer="yes" />
+
+    <clear_ai name="Laminar Flow" />
+    <add_ai name="Laminar Flow" type="CHASE_PLAYER" />
+    <clear_ai name="Turbulent Flow" />
+    <add_ai name="Turbulent Flow" type="CHASE_PLAYER" />
+</event>
+
+<event name="con_burin_teardown">
+    <if_variable name="Sector" comparator="NOT" value="1.0" />
+    <if_variable name="con_burin_running" comparator="GREATER" value="0.0" />
+    <set_variable name="con_burin_running" value="0.0" integer="yes" />
+</event>
+
+<event name="con_burin_teardown2">
+    <if_variable name="Burin System" comparator="EQUALS" value="0.0" />
+    <if_variable name="con_burin_running" comparator="GREATER" value="0.0" />
+    <set_variable name="con_burin_running" value="0.0" integer="yes" />
+</event>
+
+
+{% for ship in ships %}
+  <event name="con_sedrun_spawn_{{ ship }}">
+    <if_variable name="con_sedrun_running" comparator="GREATER" value="0.0" />
+    <if_variable name="con_sedrun_lastship" comparator="EQUALS" value="{{ ships[loop.index0 - 1] }}" />
+    <if_not_exists name="A{{ ship }}" />
+    <if_timer_finished name="con_sedrun_maintimer" />
+
+    <create type="neutral" name="A{{ ship }}" hullID="7701" sideValue="2" fleetnumber="-1" x="{{ x1 }}.0" y="{{ y1 }}.0" z="{{ z1 }}.0" angle="120" />
+    <set_ship_text name="A{{ ship }}" race="Budron" class="Faithful" desc="Budron civilian transport ship associated with lower clergy." hailtext="We must follow the Call." scan_desc="{{ scan_descs|random }}" />
+
+    <set_variable name="con_sedrun_lastship" value="{{ ship }}" integer="yes" />
+
+    <clear_ai name="A{{ ship }}" />
+    <add_ai name="A{{ ship }}" type="POINT_THROTTLE" value1="{{ x2 }}" value2="{{ y2 }}" value3="{{ z2 }}" value4="1" />
+    <set_variable name="con_sedrun_track_{{ ship }}" value="1.0" integer="yes" />
+
+    <set_timer name="con_sedrun_maintimer" seconds="{{ main_timer_secs }}" />
+  </event>
+
+  <event name="con_burin_spawn_{{ ship }}">
+    <if_variable name="con_burin_running" comparator="GREATER" value="0.0" />
+    <if_variable name="con_burin_lastship" comparator="EQUALS" value="{{ ships[loop.index0 - 1] }}" />
+    <if_not_exists name="A{{ ship }}" />
+    <if_timer_finished name="con_burin_maintimer" />
+    {% set start = burinstart | random %}
+
+    <create type="neutral" name="A{{ ship }}" hullID="7701" sideValue="2" fleetnumber="-1" x="{{ start.x }}.0" y="0.0" z="{{ start.z }}.0" angle="120" />
+
+    <set_ship_text name="A{{ ship }}" race="Budron" class="Faithful" desc="Budron civilian transport ship associated with lower clergy." hailtext="We must follow the Call." scan_desc="{{ scan_descs|random }}" />
+
+    <set_variable name="con_burin_lastship" value="{{ ship }}" integer="yes" />
+
+    <clear_ai name="A{{ ship }}" />
+    <add_ai name="A{{ ship }}" type="POINT_THROTTLE" value1="{{ bx3 }}" value2="{{ by3 }}" value3="{{ bz3 }}" value4="1" />
+    <set_variable name="con_burin_track_{{ ship }}" value="1.0" integer="yes" />
+
+    <set_timer name="con_burin_maintimer" seconds="{{ main_timer_secs }}" />
+  </event>
+
+  <event name="con_sedrun_turn1_{{ ship }}">
+    <if_variable name="con_sedrun_running" comparator="GREATER" value="0.0" />
+    <if_inside_sphere name="A{{ ship }}" centerX="{{ x2 }}" centerY="{{ y2 }}" centerZ="{{ z2 }}" radius="2000" />
+    <if_variable name="con_sedrun_track_{{ ship }}" comparator="LESS" value="2.0" />
+
+    <clear_ai name="A{{ ship }}" />
+    <set_variable name="con_sedrun_track_{{ ship }}" value="2.0" integer="yes" />
+    <add_ai name="A{{ ship }}" type="POINT_THROTTLE" value1="{{ x3 }}" value2="{{ y3 }}" value3="{{ z3 }}" value4="1" />
+  </event>
+
+  <event name="con_sedrun_turn2_{{ ship }}">
+    <if_variable name="con_sedrun_running" comparator="GREATER" value="0.0" />
+    <if_inside_sphere name="A{{ ship }}" centerX="{{ x3 }}" centerY="{{ y3 }}" centerZ="{{ z3 }}" radius="2000" />
+    <if_variable name="con_sedrun_track_{{ ship }}" comparator="LESS" value="3.0" />
+
+    <clear_ai name="A{{ ship }}" />
+    <set_variable name="con_sedrun_track_{{ ship }}" value="3.0" integer="yes" />
+    <add_ai name="A{{ ship }}" type="POINT_THROTTLE" value1="{{ x4 }}" value2="{{ y4 }}" value3="{{ z4 }}" value4="1" />
+  </event>
+
+  <event name="con_burin_turn2_{{ ship }}">
+    <if_variable name="con_burin_running" comparator="GREATER" value="0.0" />
+    <if_inside_sphere name="A{{ ship }}" centerX="{{ bx3 }}" centerY="{{ by3 }}" centerZ="{{ bz3 }}" radius="2000" />
+    <if_variable name="con_burin_track_{{ ship }}" comparator="LESS" value="3.0" />
+
+    <clear_ai name="A{{ ship }}" />
+    <set_variable name="con_burin_track_{{ ship }}" value="3.0" integer="yes" />
+    <add_ai name="A{{ ship }}" type="POINT_THROTTLE" value1="{{ bx4 }}" value2="{{ by4 }}" value3="{{ bz4 }}" value4="1" />
+  </event>
+
+  <event name="con_sedrun_arrive_{{ ship }}">
+    <if_variable name="con_sedrun_running" comparator="GREATER" value="0.0" />
+    <if_inside_sphere name="A{{ ship }}" centerX="{{ x4 }}" centerY="{{ y4 }}" centerZ="{{ z4 }}" radius="3000" />
+    <destroy name="A{{ ship }}" />
+  </event>
+
+  <event name="con_burin_arrive_{{ ship }}">
+    <if_variable name="con_burin_running" comparator="GREATER" value="0.0" />
+    <if_inside_sphere name="A{{ ship }}" centerX="{{ bx4 }}" centerY="{{ by4 }}" centerZ="{{ bz4 }}" radius="1000" />
+    <destroy name="A{{ ship }}" />
+  </event>
+{% endfor %}

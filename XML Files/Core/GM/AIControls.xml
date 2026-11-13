@@ -146,6 +146,9 @@
   {% call menu.onButtonClick("Noncombat", menu.ai.aicommands) %}
     <set_variable name="ReassignAI" value="50.0" integer="yes" />
   {% endcall %}
+  {% call menu.onButtonClick("HOnlyPlayer", menu.ai.aicommands) %}
+    <set_variable name="ReassignAI" value="14.0" integer="yes" />
+  {% endcall %}
 
   {{ menu.addDismissableSubmenu("Specials", menu.ai.aicommands) }}
 

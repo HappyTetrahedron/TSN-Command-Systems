@@ -21,6 +21,7 @@ env = {
         "NebulaEffects",
         "BudronNPCs",
         "CaltronSpecialShips",
+        "SedrunConvoy",
     ],
     "maps": [
         "Ashia",

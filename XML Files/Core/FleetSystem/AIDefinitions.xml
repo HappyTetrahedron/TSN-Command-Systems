@@ -43,6 +43,20 @@
   {% endfor %}
 {% endmacro %}
 
+{% macro AI_HuntOnlyPlayer(names) %}
+  {% for name in names %}
+    <clear_ai {{ nn(name) }} />
+    <set_object_property property="surrenderChance" value="20" {{ nn(name) }} />
+    <add_ai type="SPCL_AI" {{ nn(name) }} />
+    <add_ai type="TRY_TO_BECOME_LEADER" {{ nn(name) }} />
+    <add_ai type="CHASE_PLAYER" {{ nn(name) }} />
+    <add_ai type="CHASE_ANGER" {{ nn(name) }} />
+    <add_ai type="LEADER_LEADS" {{ nn(name) }} />
+    <add_ai type="FOLLOW_LEADER" {{ nn(name) }} />
+    <add_ai type="LAUNCH_FIGHTERS" value1="8000" {{ nn(name) }} />
+  {% endfor %}
+{% endmacro %}
+
 {% macro AI_HuntBase(names) %}
   {% for name in names %}
     <clear_ai {{ nn(name) }} />
@@ -326,6 +340,12 @@
       "skipInReassign": True,
       "description": "Prioritizes players, attacks stations and AI ships only at proximity. Fleet behaviour, follow taunts, do NOT follow comms, use specials, launch fighters."
     },
+    14: {
+      "macro": AI_HuntOnlyPlayer,
+      "name": "HOnlyPlayer",
+      "overrideAvailable": True,
+      "description": "Prioritize players, attack players in the entire sector, ignore all else unless actively shot at. Fleet behaviour, follow taunts, do NOT follow comms, use specials, launch fighters."
+    },
     50: {
       "macro": AI_Noncombat,
       "name": "Noncombat",
@@ -422,6 +442,7 @@ Skaraan Base: 11
 Hegemony Base: 12
 
 Hunt Neutral: 13 # NEW
+Hunt Only Players: 14 # NEW
 
 Noncombat Standard: 50
 Go To Nearest Station: 51
