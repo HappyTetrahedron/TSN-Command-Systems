@@ -165,7 +165,7 @@
     <if_variable name="{{ system }} System" comparator="EQUALS" value="3.0" />
     {% for entity in entityList %} {% for prefix in planet.planetTypes.keys() %}
       {% if entity.startswith(prefix) %}
-        {{ planet.deletePlanetSlices()}}
+        {{ planet.deletePlanetSlices(planet.planetTypes[prefix])}}
         <destroy name="{{ entity.removeprefix(prefix) }}" />
       {% endif %}
     {% endfor %} {% endfor %}
