@@ -135,6 +135,18 @@
   {% endcall %}
   {% endfor %}
 
+  {% for name in ["Undertrickle"] %}
+  {% call spawn.spawn(const.spawnFactions.Neutral.key, "Budron", "+Undertrickle") %}
+    <create type="enemy" use_gm_position="" angle="0" name="{{ name }}" hullID="7713" sideValue="SideValue" fleetnumber="-1" />
+
+    <set_object_property property="surrenderChance" value="0" name="{{ name }}" />
+    <clear_ai name="{{ name }}" />
+    {{ budronAI(name) }}
+    <set_special name="{{ name }}" ship="1" /> <!-- overpowered -->
+    <set_ship_text name="{{ name }}" desc="Displacement: 0.015 kt. Armament: 1 light beams. 4 Wing-mounted Drones^^Shuttlecraft of the Undercurrent, currently acting as personal conveyance to Their Holiness Clementus Sixtus VIII." />
+  {% endcall %}
+  {% endfor %}
+
   {% for name in ["Golden Fish"] %}
   {% call spawn.spawn(const.spawnFactions.Neutral.key, "Budron", "+GoldenFish") %}
     <create type="enemy" use_gm_position="" angle="0" name="{{ name }}" hullID="7704" sideValue="SideValue" fleetnumber="-1" />
