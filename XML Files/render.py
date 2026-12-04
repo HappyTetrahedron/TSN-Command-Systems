@@ -21,6 +21,7 @@ env = {
         "NebulaEffects",
         "BudronNPCs",
         "CaltronSpecialShips",
+        "GasLeak",
     ],
     "maps": [
         "Athorn",
