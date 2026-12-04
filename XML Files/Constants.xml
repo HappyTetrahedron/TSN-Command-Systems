@@ -185,63 +185,6 @@
   ]
 %}
 
-{%
-  set supplyShips = [
-    {
-      "name": "Devin",
-      "stores": {
-        "torpedo": 200,
-        "mine": 100,
-        "nuke": 80,
-        "emp": 150,
-        "pshock": 100,
-        "probe": 100,
-        "tag": 100,
-        "beacon": 80,
-      },
-    },
-    {
-      "name": "Grant",
-      "stores": {
-        "torpedo": 200,
-        "mine": 100,
-        "nuke": 80,
-        "emp": 150,
-        "pshock": 100,
-        "probe": 100,
-        "tag": 100,
-        "beacon": 80,
-      },
-    },
-    {
-      "name": "Jinn",
-      "stores": {
-        "torpedo": 200,
-        "mine": 100,
-        "nuke": 80,
-        "emp": 150,
-        "pshock": 100,
-        "probe": 100,
-        "tag": 100,
-        "beacon": 80,
-      },
-    },
-    {
-      "name": "Goblin",
-      "stores": {
-        "torpedo": 200,
-        "mine": 100,
-        "nuke": 80,
-        "emp": 150,
-        "pshock": 100,
-        "probe": 100,
-        "tag": 100,
-        "beacon": 80,
-      },
-    },
-  ]
-%}
-
 {%-
   set ordnanceIdentifiers = {
     "torpedo": "countHoming",
@@ -464,6 +407,96 @@
     "defaultSide": 2,
   },
 }
+%}
+
+{%
+  set supplyShips = [
+    {
+      "name": "Devin",
+      "desc": "Auxiliary supply ship for TSN combat vessels",
+      "fleet": True,
+      "manufacturing": True,
+      "stores": {
+        "torpedo": 200,
+        "mine": 100,
+        "nuke": 80,
+        "emp": 150,
+        "pshock": 100,
+        "probe": 100,
+        "tag": 100,
+        "beacon": 80,
+      },
+    },
+    {
+      "name": "Grant",
+      "desc": "Auxiliary supply ship for TSN combat vessels",
+      "fleet": True,
+      "manufacturing": True,
+      "stores": {
+        "torpedo": 200,
+        "mine": 100,
+        "nuke": 80,
+        "emp": 150,
+        "pshock": 100,
+        "probe": 100,
+        "tag": 100,
+        "beacon": 80,
+      },
+    },
+    {
+      "name": "Jinn",
+      "desc": "Auxiliary supply ship for TSN combat vessels",
+      "fleet": True,
+      "manufacturing": True,
+      "stores": {
+        "torpedo": 200,
+        "mine": 100,
+        "nuke": 80,
+        "emp": 150,
+        "pshock": 100,
+        "probe": 100,
+        "tag": 100,
+        "beacon": 80,
+      },
+    },
+    {
+      "name": "Goblin",
+      "desc": "Auxiliary supply ship for TSN combat vessels",
+      "fleet": True,
+      "manufacturing": True,
+      "stores": {
+        "torpedo": 200,
+        "mine": 100,
+        "nuke": 80,
+        "emp": 150,
+        "pshock": 100,
+        "probe": 100,
+        "tag": 100,
+        "beacon": 80,
+      },
+    },
+    {
+      "name": "Wellspring",
+      "faction": spawnFactions.Neutral.key,
+      "category": "Budron",
+      "hull": 7710,
+      "fleet": False,
+      "race": "Budron",
+      "desc": "Budron military supply ship",
+      "manufacturing": False,
+      "hailtext": "We can resupply you, Terrans.",
+      "stores": {
+        "torpedo": 200,
+        "mine": 100,
+        "nuke": 0,
+        "emp": 150,
+        "pshock": 100,
+        "probe": 100,
+        "tag": 100,
+        "beacon": 80,
+      },
+    },
+  ]
 %}
 
 {% set opposite = {

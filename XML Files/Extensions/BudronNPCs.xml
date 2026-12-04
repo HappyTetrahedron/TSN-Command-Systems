@@ -43,6 +43,18 @@
     <set_ship_text name="{{ name }}" race="Budron" />
 {% endmacro %}
 
+  {% call spawn.spawn(const.spawnFactions.Neutral.key, "Budron", "Faithful68", nameAssign=True, randomDir=True, autoAI=106) %}
+    <create type="neutral" name="--" hullID="7701" sideValue="2" fleetnumber="-1" use_gm_position="" />
+    <set_ship_text name="--" race="Budron" class="Faithful" desc="Budron civilian transport ship associated with lower clergy." hailtext="We must follow the Call." scan_desc="The captain is a staunch supporter of Clementus Sixtus VIII." />
+  {% endcall %}
+  {% call spawn.spawn(const.spawnFactions.Neutral.key, "Budron", "FaithfulBreaker", nameAssign=True, randomDir=True, autoAI=106) %}
+    <create type="neutral" name="--" hullID="7701" sideValue="2" fleetnumber="-1" use_gm_position="" />
+    <set_ship_text name="--" race="Budron" class="Faithful" desc="Budron civilian transport ship associated with lower clergy." hailtext="We must follow the Call." scan_desc="The captain has broken Prophecy in the past, and has a strong desire to atone for their sins." />
+  {% endcall %}
+  {% call spawn.spawn(const.spawnFactions.Neutral.key, "Budron", "FaithfulDisciple", nameAssign=True, randomDir=True, autoAI=106) %}
+    <create type="neutral" name="--" hullID="7701" sideValue="2" fleetnumber="-1" use_gm_position="" />
+    <set_ship_text name="--" race="Budron" class="Faithful" desc="Budron civilian transport ship associated with lower clergy." hailtext="We must follow the Call." scan_desc="The captain is deeply faithful." />
+  {% endcall %}
 
   {% for name in ["Angelfin"] %}
   {% call spawn.spawn(const.spawnFactions.Neutral.key, "Budron", "+Angelfin") %}
