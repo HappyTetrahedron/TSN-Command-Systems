@@ -1,0 +1,59 @@
+{# GasLeak extension - the GM can make a player ship leak gas (Haz. > Gas Leak). A leaking ship leaves a nebula of the chosen colour at its position at a regular interval. #}
+{% import 'Core/Menus.xml' as menu %}
+{% import 'Constants.xml' as const %}
+{% import 'Core/Start.xml' as start %}
+{% import 'Core/PlayerTracking.xml' as tracking %}
+
+{# Seconds between two leaked nebulae. #}
+{% set leak_interval_secs = 15 %}
+
+{# Nebula colours as named in Haz. > Terrain, with their nebType. #}
+{% set leak_colors = [("Purple", 1), ("Blue", 2), ("Yellow", 3)] %}
+
+{#
+  State per ship: GasLeak_Ship<id>_Type holds the nebType currently leaking (0 = no leak).
+  Only one colour can leak from a ship at a time, so all colours share one timer per ship.
+#}
+
+{{ menu.addDismissableSubmenu("Gas Leak", menu.main.hazard) }}
+
+{% call start.onStart("GasLeak") %}
+  {% for ship in const.shipConfigs %}
+    <set_variable name="GasLeak_Ship{{ ship.id }}_Type" value="0.0" integer="yes" />
+  {% endfor %}
+{% endcall %}
+
+{# A destroyed ship stops leaking; a respawned ship starts out intact. #}
+{% call(ship) tracking.onDestroy("GasLeak") %}
+  <set_variable name="GasLeak_Ship{{ ship.id }}_Type" value="0.0" integer="yes" />
+{% endcall %}
+
+{% for ship in const.shipConfigs %}
+
+  {# GM menu: Gas Leak > <Ship> > <Colour> / Stop Leak #}
+  {% for color, nebType in leak_colors %}
+    {% call menu.onMenuClick(ship.name + "\\" + color, "Gas Leak") %}
+      <set_variable name="GasLeak_Ship{{ ship.id }}_Type" value="{{ nebType }}.0" integer="yes" />
+      {# Expire the timer so the first cloud appears right away. #}
+      <set_timer name="GasLeak_Ship{{ ship.id }}" seconds="0" />
+    {% endcall %}
+  {% endfor %}
+  {% call menu.onMenuClick(ship.name + "\\Stop Leak", "Gas Leak") %}
+    <set_variable name="GasLeak_Ship{{ ship.id }}_Type" value="0.0" integer="yes" />
+  {% endcall %}
+
+  {# Leak: one event per colour, since nebType must be a literal. #}
+  {% for color, nebType in leak_colors %}
+    <event name="Gas Leak Ship{{ ship.id }} {{ color }}">
+      <if_variable name="GasLeak_Ship{{ ship.id }}_Type" comparator="EQUALS" value="{{ nebType }}.0" />
+      <if_timer_finished name="GasLeak_Ship{{ ship.id }}" />
+      <if_exists player_slot="{{ ship.slot }}" />
+      <get_object_property property="positionX" player_slot="{{ ship.slot }}" variable="GasLeak_Ship{{ ship.id }}_X" />
+      <get_object_property property="positionY" player_slot="{{ ship.slot }}" variable="GasLeak_Ship{{ ship.id }}_Y" />
+      <get_object_property property="positionZ" player_slot="{{ ship.slot }}" variable="GasLeak_Ship{{ ship.id }}_Z" />
+      <create count="1" type="nebulas" nebType="{{ nebType }}" startX="GasLeak_Ship{{ ship.id }}_X" startY="GasLeak_Ship{{ ship.id }}_Y" startZ="GasLeak_Ship{{ ship.id }}_Z" radius="1" />
+      <set_timer name="GasLeak_Ship{{ ship.id }}" seconds="{{ leak_interval_secs }}" />
+    </event>
+  {% endfor %}
+
+{% endfor %}
