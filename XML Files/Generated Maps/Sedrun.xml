@@ -379,56 +379,56 @@
         <set_relative_position name2="P0" distance="2000" angle="0.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P0" />
         <set_object_property property="angle" value="0.0" name="P0" />
-        <set_ship_text name="P0" newname=" " />
+        <set_ship_text name="P0" newname="   " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P1" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P1" />
         <set_object_property property="artScale" value="8" name="P1" />
         <set_relative_position name2="P1" distance="2000" angle="45.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P1" />
         <set_object_property property="angle" value="0.78539816339" name="P1" />
-        <set_ship_text name="P1" newname=" " />
+        <set_ship_text name="P1" newname="   " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P2" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P2" />
         <set_object_property property="artScale" value="8" name="P2" />
         <set_relative_position name2="P2" distance="2000" angle="90.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P2" />
         <set_object_property property="angle" value="1.57079632678" name="P2" />
-        <set_ship_text name="P2" newname=" " />
+        <set_ship_text name="P2" newname="   " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P3" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P3" />
         <set_object_property property="artScale" value="8" name="P3" />
         <set_relative_position name2="P3" distance="2000" angle="135.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P3" />
         <set_object_property property="angle" value="2.35619449017" name="P3" />
-        <set_ship_text name="P3" newname=" " />
+        <set_ship_text name="P3" newname="   " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P4" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P4" />
         <set_object_property property="artScale" value="8" name="P4" />
         <set_relative_position name2="P4" distance="2000" angle="180.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P4" />
         <set_object_property property="angle" value="3.14159265356" name="P4" />
-        <set_ship_text name="P4" newname=" " />
+        <set_ship_text name="P4" newname="   " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P5" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P5" />
         <set_object_property property="artScale" value="8" name="P5" />
         <set_relative_position name2="P5" distance="2000" angle="225.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P5" />
         <set_object_property property="angle" value="3.92699081695" name="P5" />
-        <set_ship_text name="P5" newname=" " />
+        <set_ship_text name="P5" newname="   " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P6" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P6" />
         <set_object_property property="artScale" value="8" name="P6" />
         <set_relative_position name2="P6" distance="2000" angle="270.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P6" />
         <set_object_property property="angle" value="4.71238898034" name="P6" />
-        <set_ship_text name="P6" newname=" " />
+        <set_ship_text name="P6" newname="   " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P7" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P7" />
         <set_object_property property="artScale" value="8" name="P7" />
         <set_relative_position name2="P7" distance="2000" angle="315.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P7" />
         <set_object_property property="angle" value="5.49778714373" name="P7" />
-        <set_ship_text name="P7" newname=" " />
+        <set_ship_text name="P7" newname="   " />
     <set_object_property property="angleDelta" value="0.004" name="DEATHSTARIron Moon" />
     <set_object_property property="pushRadius" value="2000" name="DEATHSTARIron Moon" />
     <set_ship_text name="DEATHSTARIron Moon" newname="Iron Moon" />
@@ -500,14 +500,14 @@
 
       <event name="Destroy Sector Entities">
     <if_variable name="Sedrun System" comparator="EQUALS" value="3.0" />
-                     <destroy name=" " />
-    <destroy name=" " />
-    <destroy name=" " />
-    <destroy name=" " />
-    <destroy name=" " />
-    <destroy name=" " />
-    <destroy name=" " />
-    <destroy name=" " />
+                     <destroy name="   " />
+    <destroy name="   " />
+    <destroy name="   " />
+    <destroy name="   " />
+    <destroy name="   " />
+    <destroy name="   " />
+    <destroy name="   " />
+    <destroy name="   " />
 
         <destroy name="Iron Moon" />
               <destroy name=" " />
@@ -1917,11 +1917,14 @@
 
 
 
+                                     
+
   <event name="Sedrun - Run On Load">
     <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
     <if_variable name="_SedrunOnLoadRan" comparator="NOT" value="1.0" />
       <set_timer name="Sedrun_IronMoon_Check" seconds="1" />
   <set_variable name="Sector Locked" value="1.0" integer="yes" />
+  <set_variable name="Sedrun_Blast_Ring" value="0.0" integer="yes" />
 
     <set_variable name="_SedrunOnLoadRan" value="1.0" integer="yes" />
   </event>
@@ -1939,6 +1942,8 @@
   <clear_gm_button text="ToSedrun" />
   <clear_gm_button text="ToAthorn" />
   <clear_gm_button text="RMIronMoon" />
+  <clear_gm_button text="BlowMoon" />
+  <set_variable name="Sedrun_Blast_Ring" value="0.0" integer="yes" />
   <set_variable name="Sedrun_Button" value="0.0" integer="yes" />
   <set_variable name="Sedrun_Button2" value="0.0" integer="yes" />
 
@@ -2194,6 +2199,7 @@
       <if_variable name="Sedrun_Button" comparator="NOT" value="1.0" />
   <set_gm_button text="ToIronMoon" x="840" y="120" h="30" w="90" />
   <set_gm_button text="RMIronMoon" x="840" y="180" h="30" w="90" />
+  <set_gm_button text="BlowMoon" x="840" y="240" h="30" w="90" />
   <clear_gm_button text="ToSedrun" />
   <set_variable name="Sedrun_Button" value="1.0" integer="yes" />
 
@@ -2207,6 +2213,7 @@
   <set_gm_button text="ToSedrun" x="840" y="120" h="30" w="90" />
   <clear_gm_button text="ToIronMoon" />
   <clear_gm_button text="RMIronMoon" />
+  <clear_gm_button text="BlowMoon" />
   <set_variable name="Sedrun_Button" value="2.0" integer="yes" />
 
   </event>
@@ -2217,13 +2224,14 @@
   <clear_gm_button text="ToSedrun" />
   <clear_gm_button text="ToAthorn" />
   <clear_gm_button text="RMIronMoon" />
+  <clear_gm_button text="BlowMoon" />
   <set_variable name="Sedrun_Button" value="0.0" integer="yes" />
   <set_variable name="Sedrun_Button2" value="0.0" integer="yes" />
 </event>
 
+
 <event name="Iron Moon Yeet">
     <if_gm_button text="RMIronMoon" />
-    <destroy name="Iron Moon" />
       <destroy name=" " />
       <destroy name="  " />
       <destroy name=" " />
@@ -2246,15 +2254,467 @@
       <destroy name="  " />
       <destroy name=" " />
       <destroy name="  " />
-      <destroy name="" />
-      <destroy name="" />
-      <destroy name="" />
-      <destroy name="" />
-      <destroy name="" />
-      <destroy name="" />
-      <destroy name="" />
-      <destroy name="" />
+        <destroy name="Iron Moon" />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+
 </event>
+
+
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+      <if_gm_button text="BlowMoon" />
+  <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="0.0" />
+      <destroy name="Iron Moon" />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+
+  <set_variable name="Sedrun_MoonGone" value="1.0" integer="yes" />
+  <set_variable name="Sedrun_Blast_Ring" value="1.0" integer="yes" />
+  <set_timer name="Sedrun_Blast" seconds="0" />
+
+  </event>
+
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 1/30: radius 3540, 18 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="1.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+    <create count="18" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="3540" startAngle="0" endAngle="340" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="2.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 2/30: radius 7080, 37 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="2.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+    <create count="37" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="7080" startAngle="0" endAngle="350" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="3.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 3/30: radius 10620, 55 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="3.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="5310" />
+    <create count="55" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="10620" startAngle="0" endAngle="353" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="4.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 4/30: radius 14160, 74 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="4.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="8850" />
+    <create count="74" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="14160" startAngle="0" endAngle="355" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="5.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 5/30: radius 17700, 92 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="5.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="12390" />
+    <create count="92" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="17700" startAngle="0" endAngle="356" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="6.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 6/30: radius 21241, 111 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="6.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="15930" />
+    <create count="111" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="21241" startAngle="0" endAngle="356" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="7.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 7/30: radius 24781, 129 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="7.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="19470" />
+    <create count="129" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="24781" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="8.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 8/30: radius 28321, 148 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="8.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="23011" />
+    <create count="148" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="28321" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="9.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 9/30: radius 31861, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="9.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="26551" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="31861" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="10.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 10/30: radius 35401, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="10.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="30091" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="35401" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="11.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 11/30: radius 38941, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="11.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="33631" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="38941" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="12.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 12/30: radius 42482, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="12.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="37171" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="42482" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="13.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 13/30: radius 46022, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="13.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="40711" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="46022" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="14.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 14/30: radius 49562, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="14.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="44252" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="49562" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="15.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 15/30: radius 53102, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="15.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="47792" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="53102" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="16.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 16/30: radius 56642, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="16.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="51332" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="56642" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="17.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 17/30: radius 60182, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="17.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="54872" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="60182" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="18.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 18/30: radius 63723, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="18.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="58412" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="63723" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="19.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 19/30: radius 67263, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="19.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="61952" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="67263" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="20.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 20/30: radius 70803, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="20.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="65493" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="70803" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="21.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 21/30: radius 74343, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="21.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="69033" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="74343" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="22.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 22/30: radius 77883, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="22.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="72573" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="77883" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="23.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 23/30: radius 81423, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="23.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="76113" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="81423" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="24.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 24/30: radius 84964, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="24.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="79653" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="84964" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="25.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 25/30: radius 88504, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="25.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="83193" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="88504" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="26.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 26/30: radius 92044, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="26.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="86734" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="92044" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="27.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 27/30: radius 95584, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="27.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="90274" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="95584" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="28.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 28/30: radius 99124, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="28.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="93814" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="99124" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="29.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 29/30: radius 102664, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="29.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="97354" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="102664" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="30.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+        <!-- Iron Moon blast ring 30/30: radius 106205, 150 mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="30.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+      <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="100894" />
+    <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="106205" startAngle="0" endAngle="357" randomRange="300" />
+    <set_variable name="Sedrun_Blast_Ring" value="31.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="1" />
+
+  </event>
+
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+      <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="31.0" />
+  <if_timer_finished name="Sedrun_Blast" />
+    <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="107805" />
+  <set_variable name="Sedrun_Blast_Ring" value="-1.0" integer="yes" />
+
+  </event>
+
+  <event name="Sedrun - Run If Not In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+        <if_variable name="Sector" comparator="NOT" value="1" />
+      <if_variable name="Sedrun_Blast_Ring" comparator="NOT" value="0.0" />
+  <set_variable name="Sedrun_Blast_Ring" value="0.0" integer="yes" />
+
+  </event>
+
+  <event name="Sedrun - Run If In Sector [1]">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+        <if_variable name="Sector" comparator="EQUALS" value="1" />
+      <if_variable name="Sedrun_MoonGone" comparator="EQUALS" value="1.0" />
+  <if_exists name="Iron Moon" />
+      <destroy name="Iron Moon" />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+      <destroy name="   " />
+
+
+  </event>
 
 <event name="Sedrun Teleport">
   <if_gm_button text="ToIronMoon" />

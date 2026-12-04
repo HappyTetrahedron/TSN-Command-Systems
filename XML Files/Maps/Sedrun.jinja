@@ -6,9 +6,30 @@
 
 {% set num_ring_fragments = 11 %}
 
+{# Iron Moon explosion (GM button "BlowMoon", sector 1): expanding rings of mines around the Moon. #}
+{% set moon_x = 22782 %}
+{% set moon_z = 72917 %}
+{% set map_size = 100000 %}
+{% set blast_duration_secs = 30 %}        {# time until the rings reach the farthest map corner #}
+{% set blast_ring_interval_secs = 1 %}    {# time between two rings #}
+{% set blast_mine_spacing = 1200 %}       {# target distance between mines on a ring #}
+{% set blast_max_mines_per_ring = 150 %}  {# cap per ring, to avoid freezing the clients #}
+{% set blast_min_mines_per_ring = 12 %}
+{% set blast_ring_jitter = 300 %}         {# random offset per mine, for a ragged front #}
+{% set blast_clear_behind = True %}       {# keep only the two newest rings; clear all blast mines at the end #}
+
+{% set blast = namespace(r_max=0) %}
+{% for cx, cz in [(0, 0), (map_size, 0), (0, map_size), (map_size, map_size)] %}
+  {% set d = ((cx - moon_x) ** 2 + (cz - moon_z) ** 2) ** 0.5 %}
+  {% if d > blast.r_max %}{% set blast.r_max = d %}{% endif %}
+{% endfor %}
+{% set blast_ring_count = (blast_duration_secs / blast_ring_interval_secs) | int %}
+{% set blast_ring_step = blast.r_max / blast_ring_count %}
+
 {% call sysutil.runOnMapLoad(g.map) %}
   <set_timer name="Sedrun_IronMoon_Check" seconds="{{ timer_interval }}" />
   <set_variable name="Sector Locked" value="1.0" integer="yes" />
+  <set_variable name="Sedrun_Blast_Ring" value="0.0" integer="yes" />
 {% endcall %}
 
 {% call sysutil.runOnMapUnload(g.map) %}
@@ -17,6 +38,8 @@
   <clear_gm_button text="ToSedrun" />
   <clear_gm_button text="ToAthorn" />
   <clear_gm_button text="RMIronMoon" />
+  <clear_gm_button text="BlowMoon" />
+  <set_variable name="Sedrun_Blast_Ring" value="0.0" integer="yes" />
   <set_variable name="Sedrun_Button" value="0.0" integer="yes" />
   <set_variable name="Sedrun_Button2" value="0.0" integer="yes" />
 {% endcall %}
@@ -79,6 +102,7 @@
   <if_variable name="Sedrun_Button" comparator="NOT" value="1.0" />
   <set_gm_button text="ToIronMoon" x="840" y="120" h="30" w="90" />
   <set_gm_button text="RMIronMoon" x="840" y="180" h="30" w="90" />
+  <set_gm_button text="BlowMoon" x="840" y="240" h="30" w="90" />
   <clear_gm_button text="ToSedrun" />
   <set_variable name="Sedrun_Button" value="1.0" integer="yes" />
 {% endcall %}
@@ -88,6 +112,7 @@
   <set_gm_button text="ToSedrun" x="840" y="120" h="30" w="90" />
   <clear_gm_button text="ToIronMoon" />
   <clear_gm_button text="RMIronMoon" />
+  <clear_gm_button text="BlowMoon" />
   <set_variable name="Sedrun_Button" value="2.0" integer="yes" />
 {% endcall %}
 
@@ -97,21 +122,82 @@
   <clear_gm_button text="ToSedrun" />
   <clear_gm_button text="ToAthorn" />
   <clear_gm_button text="RMIronMoon" />
+  <clear_gm_button text="BlowMoon" />
   <set_variable name="Sedrun_Button" value="0.0" integer="yes" />
   <set_variable name="Sedrun_Button2" value="0.0" integer="yes" />
 </event>
 
+{# Iron Moon planet slices are named "   " (three spaces, see sliceName in Planets.jinja). #}
+{% macro destroyMoonPlanet() %}
+    <destroy name="Iron Moon" />
+    {% for i in range(8) %}
+      <destroy name="   " />
+    {% endfor %}
+{% endmacro %}
+
 <event name="Iron Moon Yeet">
     <if_gm_button text="RMIronMoon" />
-    <destroy name="Iron Moon" />
     {% for i in range(num_ring_fragments) %}
       <destroy name=" " />
       <destroy name="  " />
     {% endfor %}
-    {% for i in range(8) %}
-      <destroy name="" />
-    {% endfor %}
+    {{ destroyMoonPlanet() }}
 </event>
+
+{#########################
+   Iron Moon explosion
+   Sedrun_Blast_Ring: 0 = idle, 1..N = next ring to spawn, N+1 = finishing, -1 = done.
+   Sedrun_MoonGone: 1 once the Moon has exploded (never reset), so it stays gone when the sector is re-created.
+   The ring fragments around the Moon stay in place as debris.
+ #########################}
+
+{% call sysutil.runIfInSector(g.map, [1]) %}
+  <if_gm_button text="BlowMoon" />
+  <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="0.0" />
+  {{ destroyMoonPlanet() }}
+  <set_variable name="Sedrun_MoonGone" value="1.0" integer="yes" />
+  <set_variable name="Sedrun_Blast_Ring" value="1.0" integer="yes" />
+  <set_timer name="Sedrun_Blast" seconds="0" />
+{% endcall %}
+
+{% for i in range(1, blast_ring_count + 1) %}
+  {% set r = (blast_ring_step * i) | int %}
+  {% set n = [[(2 * 3.14159 * r / blast_mine_spacing) | int, blast_min_mines_per_ring] | max, blast_max_mines_per_ring] | min %}
+  {% call sysutil.runIfInSector(g.map, [1]) %}
+    <!-- Iron Moon blast ring {{ i }}/{{ blast_ring_count }}: radius {{ r }}, {{ n }} mines -->
+    <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="{{ i }}.0" />
+    <if_timer_finished name="Sedrun_Blast" />
+    {% if blast_clear_behind and i > 2 %}
+      {# Remove ring i-2 (and older), keep ring i-1. #}
+      <destroy_near type="mines" centerX="{{ moon_x }}" centerY="0" centerZ="{{ moon_z }}" radius="{{ (blast_ring_step * (i - 1.5)) | int }}" />
+    {% endif %}
+    <create count="{{ n }}" type="mines" startX="{{ moon_x }}.0" startY="0.0" startZ="{{ moon_z }}.0" radius="{{ r }}" startAngle="0" endAngle="{{ (360 - 360 / n) | int }}" randomRange="{{ blast_ring_jitter }}" />
+    <set_variable name="Sedrun_Blast_Ring" value="{{ i + 1 }}.0" integer="yes" />
+    <set_timer name="Sedrun_Blast" seconds="{{ blast_ring_interval_secs }}" />
+  {% endcall %}
+{% endfor %}
+
+{% call sysutil.runIfInSector(g.map, [1]) %}
+  <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="{{ blast_ring_count + 1 }}.0" />
+  <if_timer_finished name="Sedrun_Blast" />
+  {% if blast_clear_behind %}
+    <destroy_near type="mines" centerX="{{ moon_x }}" centerY="0" centerZ="{{ moon_z }}" radius="{{ (blast.r_max + 2 * blast_ring_jitter + 1000) | int }}" />
+  {% endif %}
+  <set_variable name="Sedrun_Blast_Ring" value="-1.0" integer="yes" />
+{% endcall %}
+
+{# Players left sector 1: stop the blast where it is. #}
+{% call sysutil.runIfNotInSector(g.map, [1]) %}
+  <if_variable name="Sedrun_Blast_Ring" comparator="NOT" value="0.0" />
+  <set_variable name="Sedrun_Blast_Ring" value="0.0" integer="yes" />
+{% endcall %}
+
+{# Sector 1 re-created after the explosion: remove the Moon again. #}
+{% call sysutil.runIfInSector(g.map, [1]) %}
+  <if_variable name="Sedrun_MoonGone" comparator="EQUALS" value="1.0" />
+  <if_exists name="Iron Moon" />
+  {{ destroyMoonPlanet() }}
+{% endcall %}
 
 <event name="Sedrun Teleport">
   <if_gm_button text="ToIronMoon" />

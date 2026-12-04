@@ -27,6 +27,7 @@ set planetTypes = {
     'DEATHSTAR': {
         'textureFiles': ['TSN\\Planets\\planetTex6', 'TSN\\Planets\\planetTex6', 'TSN\\Planets\\planetTex6', 'TSN\\Planets\\planetTex6', 'TSN\\Planets\\planetTex6', 'TSN\\Planets\\planetTex6', 'TSN\\Planets\\planetTex6', 'TSN\\Planets\\planetTex6'],
         'scale': 1,
+        'sliceName': '   ',
     },
     'GREEN-PLANET': {
         'textureFiles': ['TSN\\Planets\\planetTex7', 'TSN\\Planets\\planetTex7', 'TSN\\Planets\\planetTex7', 'TSN\\Planets\\planetTex7', 'TSN\\Planets\\planetTex7', 'TSN\\Planets\\planetTex7', 'TSN\\Planets\\planetTex7', 'TSN\\Planets\\planetTex7'],
@@ -52,6 +53,10 @@ set planetTypes = {
 
 %}
 
+{#
+  Planet slices are named " " by default. A planet type can set its own 'sliceName' (e.g. DEATHSTAR: three spaces),
+  so its slices can be destroyed without also hitting other planets' slices or other objects named " ".
+#}
 {% macro createPlanetSlices(relativeTo, p, prefix) %}
     {% for i in range(8) %}
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P{{ i  }}" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\{{ p.textureFiles[i] }}.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
@@ -60,15 +65,15 @@ set planetTypes = {
         <set_relative_position name2="P{{ i  }}" distance="{{ 2000 * p.scale }}" angle="{{ 45 * i }}.0" name1="{{ relativeTo }}" />
         <set_object_property property="positionY" value="0.0" name="P{{ i  }}" />
         <set_object_property property="angle" value="{{ i * 0.78539816339 }}" name="P{{ i  }}" />
-        <set_ship_text name="P{{ i  }}" newname=" " />
+        <set_ship_text name="P{{ i  }}" newname="{{ p.get('sliceName', ' ') }}" />
     {% endfor %}
     <set_object_property property="angleDelta" value="0.004" name="{{ relativeTo }}" />
     <set_object_property property="pushRadius" value="{{ 2000 * p.scale }}" name="{{ relativeTo }}" />
     <set_ship_text name="{{ relativeTo }}" newname="{{ relativeTo.removeprefix(prefix) }}" />
 {% endmacro %}
 
-{% macro deletePlanetSlices() %}
+{% macro deletePlanetSlices(p={}) %}
     {% for i in range(8) %}
-    <destroy name=" " />
+    <destroy name="{{ p.get('sliceName', ' ') }}" />
     {% endfor %}
 {% endmacro %}
