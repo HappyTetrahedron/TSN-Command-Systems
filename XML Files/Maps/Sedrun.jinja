@@ -13,6 +13,12 @@
 
 {% call sysutil.runOnMapUnload(g.map) %}
   <set_variable name="Sector Locked" value="0.0" integer="yes" />
+  <clear_gm_button text="ToIronMoon" />
+  <clear_gm_button text="ToSedrun" />
+  <clear_gm_button text="ToAthorn" />
+  <clear_gm_button text="RMIronMoon" />
+  <set_variable name="Sedrun_Button" value="0.0" integer="yes" />
+  <set_variable name="Sedrun_Button2" value="0.0" integer="yes" />
 {% endcall %}
 
 {% call sysutil.runIfInSector(g.map, [1]) %}
@@ -63,11 +69,15 @@
   <set_variable name="Sedrun_1_Ring" value="0.0" integer="yes" />
 {% endcall %}
 
+{% call sysutil.runIfOnMap(g.map) %}
+  <if_variable name="Sedrun_Button2" comparator="NOT" value="1.0" />
+  <set_variable name="Sedrun_Button2" value="1.0" integer="yes" />
+  <set_gm_button text="ToAthorn" x="840" y="150" h="30" w="90" />
+{% endcall %}
 
 {% call sysutil.runIfInSector(g.map, [1]) %}
   <if_variable name="Sedrun_Button" comparator="NOT" value="1.0" />
   <set_gm_button text="ToIronMoon" x="840" y="120" h="30" w="90" />
-  <set_gm_button text="IMRename" x="840" y="150" h="30" w="90" />
   <set_gm_button text="RMIronMoon" x="840" y="180" h="30" w="90" />
   <clear_gm_button text="ToSedrun" />
   <set_variable name="Sedrun_Button" value="1.0" integer="yes" />
@@ -78,7 +88,6 @@
   <set_gm_button text="ToSedrun" x="840" y="120" h="30" w="90" />
   <clear_gm_button text="ToIronMoon" />
   <clear_gm_button text="RMIronMoon" />
-  <clear_gm_button text="IMRename" />
   <set_variable name="Sedrun_Button" value="2.0" integer="yes" />
 {% endcall %}
 
@@ -86,20 +95,15 @@
   <if_variable name="GM_Menu_Clear_All" comparator="GREATER_EQUAL" value="1.0" />
   <clear_gm_button text="ToIronMoon" />
   <clear_gm_button text="ToSedrun" />
+  <clear_gm_button text="ToAthorn" />
   <clear_gm_button text="RMIronMoon" />
-  <clear_gm_button text="IMRename" />
-  <set_variable name="Sedrun_1_Button" value="0.0" integer="yes" />
-</event>
-
-<event name="Iron Moon Rename">
-    <if_gm_button text="IMRename" />
-    <set_ship_text name="*UNKNOWN*" newname="Iron Moon" />
+  <set_variable name="Sedrun_Button" value="0.0" integer="yes" />
+  <set_variable name="Sedrun_Button2" value="0.0" integer="yes" />
 </event>
 
 <event name="Iron Moon Yeet">
     <if_gm_button text="RMIronMoon" />
     <destroy name="Iron Moon" />
-    <destroy name="*UNKNOWN*" />
     {% for i in range(num_ring_fragments) %}
       <destroy name=" " />
       <destroy name="  " />
@@ -108,11 +112,6 @@
       <destroy name="" />
     {% endfor %}
 </event>
-
-{% call sysutil.runIfNotInSector(g.map, [1]) %}
-  <if_exists name="Iron Moon" />
-  <destroy name="Iron Moon" />
-{% endcall %}
 
 <event name="Sedrun Teleport">
   <if_gm_button text="ToIronMoon" />
@@ -137,12 +136,28 @@
   <!-- I feel gross for this one -->
   <set_timer name="Sedrun_LockReset" seconds="5" />
 </event>
+
+<event name="Sedrun Teleport to Athorn">
+  <if_gm_button text="ToAthorn" />
+  <set_variable name="Sector Locked" value="0.0" integer="yes" />
+  <set_variable name="Sedrun System" value="3.0" integer="yes" />
+  <set_variable name="System" value="0.0" />
+  <set_variable name="System Settings" value="1.0" />
+  <destroy_near type="all" radius="100000" centerX="50000" centerY="0" centerZ="50000" />
+  <set_variable name="Athorn System" value="1.0" />
+  <set_variable name="Burin to Athorn" value="1.0" />
+  <set_variable name="Sector" value="3" />
+  <set_variable name="shipsInrange" value="0.0" integer="yes" />
+  <set_timer name="Transition" seconds="2" />
+  <set_variable name="ExitorRetreat" value="1.0" />
+  <set_variable name="Gate System" value="0.0" />
+</event>
   
-<event name="Lock Reset">
+{% call sysutil.runIfOnMap(g.map) %}
   <if_timer_finished name="Sedrun_LockReset" />
   <if_variable name="Sector Locked" value="1.0" comparator="NOT" />
   <set_variable name="Sector Locked" value="1.0" integer="yes" />
-</event>
+{% endcall %}
 
 {% for ship in const.shipConfigs %}
   {% call sysutil.runIfInSector(g.map, [2]) %}

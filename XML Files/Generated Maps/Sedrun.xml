@@ -315,7 +315,7 @@
     
 <create type="neutral" x="34055.0" y="0.0" z="72249.0" angle="121.4" name="Communion" hullID="7714" sideValue="sectorSide" />
     
-<create type="genericMesh" x="22782.0" y="0.0" z="72917.0" angle="0" name="DEATHSTAR*UNKNOWN*" meshFileName="dat\TSN\USFP\marker.dxs" textureFileName="dat\TSN\USFP\marker.png" colorRed="0.0" colorGreen="0.8" colorBlue="0.0" />
+<create type="genericMesh" x="22782.0" y="0.0" z="72917.0" angle="0" name="DEATHSTARIron Moon" meshFileName="dat\TSN\USFP\marker.dxs" textureFileName="dat\TSN\USFP\marker.png" colorRed="0.0" colorGreen="0.8" colorBlue="0.0" />
     
 <create type="genericMesh" x="27528.0" y="0.0" z="27453.0" angle="0" name="SAND-PLANETDisentis" meshFileName="dat\TSN\USFP\marker.dxs" textureFileName="dat\TSN\USFP\marker.png" colorRed="0.0" colorGreen="0.8" colorBlue="0.0" />
     
@@ -363,7 +363,7 @@
     
 <set_ship_text name="SAND-PLANETDisentis" race="Class Y" class="Planet" desc="Arid sand planet. Scans indicate 86% of the planet's surface used to be covered in water or water-ice." scan_desc="Detected mining installation on the surface, likely used to bring large volumes of water into space." hailtext="Please respect our full authority in these waters, as the Prophecy foretold." />
     
-<set_ship_text name="DEATHSTAR*UNKNOWN*" race="That's No" class="Moon" desc="The object radiates infrared energy. Spectroscopic analysis results suggest a profile similar to a class of stellar object known as an iron star. Hawking radiation detected towards the poles. Gravity at surface: 25G. Invulnerable to conventional weaponry. Deep scan recommended." scan_desc="DATABASE MATCH: Caltron artifact, originally discovered 71023-2240 in Vilnara asteroid belt, titled 'Iron Moon'. [see: Zu Chongzhi et al].^^Artifact was later recognized by Budron contacts as a holy artefact of their culture, seized by Budron delegates, and hyperjumped to an unknown location." />
+<set_ship_text name="DEATHSTARIron Moon" race="That's No" class="Moon" desc="The object radiates infrared energy. Spectroscopic analysis results suggest a profile similar to a class of stellar object known as an iron star. Hawking radiation detected towards the poles. Gravity at surface: 25G. Invulnerable to conventional weaponry. Deep scan recommended." scan_desc="DATABASE MATCH: Caltron artifact, originally discovered 71023-2240 in Vilnara asteroid belt, titled 'Iron Moon'. [see: Zu Chongzhi et al].^^Artifact was later recognized by Budron contacts as a holy artefact of their culture, seized by Budron delegates, and hyperjumped to an unknown location." />
   
 
     <create type="genericMesh" x="100000.0" y="0.0" z="0.0" name="Sedrun I" meshFileName="dat\TSN\USFP\marker.dxs" textureFileName="dat\TSN\USFP\marker.png" colorRed="1.0" colorGreen="1.0" colorBlue="1.0" />
@@ -376,62 +376,62 @@
                          <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P0" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P0" />
         <set_object_property property="artScale" value="8" name="P0" />
-        <set_relative_position name2="P0" distance="2000" angle="0.0" name1="DEATHSTAR*UNKNOWN*" />
+        <set_relative_position name2="P0" distance="2000" angle="0.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P0" />
         <set_object_property property="angle" value="0.0" name="P0" />
         <set_ship_text name="P0" newname=" " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P1" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P1" />
         <set_object_property property="artScale" value="8" name="P1" />
-        <set_relative_position name2="P1" distance="2000" angle="45.0" name1="DEATHSTAR*UNKNOWN*" />
+        <set_relative_position name2="P1" distance="2000" angle="45.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P1" />
         <set_object_property property="angle" value="0.78539816339" name="P1" />
         <set_ship_text name="P1" newname=" " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P2" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P2" />
         <set_object_property property="artScale" value="8" name="P2" />
-        <set_relative_position name2="P2" distance="2000" angle="90.0" name1="DEATHSTAR*UNKNOWN*" />
+        <set_relative_position name2="P2" distance="2000" angle="90.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P2" />
         <set_object_property property="angle" value="1.57079632678" name="P2" />
         <set_ship_text name="P2" newname=" " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P3" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P3" />
         <set_object_property property="artScale" value="8" name="P3" />
-        <set_relative_position name2="P3" distance="2000" angle="135.0" name1="DEATHSTAR*UNKNOWN*" />
+        <set_relative_position name2="P3" distance="2000" angle="135.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P3" />
         <set_object_property property="angle" value="2.35619449017" name="P3" />
         <set_ship_text name="P3" newname=" " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P4" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P4" />
         <set_object_property property="artScale" value="8" name="P4" />
-        <set_relative_position name2="P4" distance="2000" angle="180.0" name1="DEATHSTAR*UNKNOWN*" />
+        <set_relative_position name2="P4" distance="2000" angle="180.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P4" />
         <set_object_property property="angle" value="3.14159265356" name="P4" />
         <set_ship_text name="P4" newname=" " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P5" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P5" />
         <set_object_property property="artScale" value="8" name="P5" />
-        <set_relative_position name2="P5" distance="2000" angle="225.0" name1="DEATHSTAR*UNKNOWN*" />
+        <set_relative_position name2="P5" distance="2000" angle="225.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P5" />
         <set_object_property property="angle" value="3.92699081695" name="P5" />
         <set_ship_text name="P5" newname=" " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P6" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P6" />
         <set_object_property property="artScale" value="8" name="P6" />
-        <set_relative_position name2="P6" distance="2000" angle="270.0" name1="DEATHSTAR*UNKNOWN*" />
+        <set_relative_position name2="P6" distance="2000" angle="270.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P6" />
         <set_object_property property="angle" value="4.71238898034" name="P6" />
         <set_ship_text name="P6" newname=" " />
         <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P7" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex6.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P7" />
         <set_object_property property="artScale" value="8" name="P7" />
-        <set_relative_position name2="P7" distance="2000" angle="315.0" name1="DEATHSTAR*UNKNOWN*" />
+        <set_relative_position name2="P7" distance="2000" angle="315.0" name1="DEATHSTARIron Moon" />
         <set_object_property property="positionY" value="0.0" name="P7" />
         <set_object_property property="angle" value="5.49778714373" name="P7" />
         <set_ship_text name="P7" newname=" " />
-    <set_object_property property="angleDelta" value="0.004" name="DEATHSTAR*UNKNOWN*" />
-    <set_object_property property="pushRadius" value="2000" name="DEATHSTAR*UNKNOWN*" />
-    <set_ship_text name="DEATHSTAR*UNKNOWN*" newname="*UNKNOWN*" />
+    <set_object_property property="angleDelta" value="0.004" name="DEATHSTARIron Moon" />
+    <set_object_property property="pushRadius" value="2000" name="DEATHSTARIron Moon" />
+    <set_ship_text name="DEATHSTARIron Moon" newname="Iron Moon" />
 
                   <create type="genericMesh" x="100.0" y="0.0" z="100.0" angle="0" name="P0" meshFileName="dat\TSN\Planets\planet8.dxs" textureFileName="dat\TSN\Planets\planetTex5.png" fakeShieldsFront="1" fakeShieldsRear="1" hasFakeShldFreq="1" colorRed="1.0" colorGreen="0.0" colorBlue="1.0" />
         <set_object_property property="pushRadius" value="0.0" name="P0" />
@@ -509,7 +509,7 @@
     <destroy name=" " />
     <destroy name=" " />
 
-        <destroy name="*UNKNOWN*" />
+        <destroy name="Iron Moon" />
               <destroy name=" " />
     <destroy name=" " />
     <destroy name=" " />
@@ -524,7 +524,7 @@
     <destroy name="Burin Gate" />
     <destroy name="Flow Control" />
     <destroy name="Communion" />
-    <destroy name="DEATHSTAR*UNKNOWN*" />
+    <destroy name="DEATHSTARIron Moon" />
     <destroy name="SAND-PLANETDisentis" />
     <destroy name="Immense Mission" />
     <destroy name="Chunk" />
@@ -1933,6 +1933,12 @@
     <if_variable name="Sedrun System" comparator="LESS" value="1.0" />
     <if_variable name="_SedrunOnUnloadRan" comparator="NOT" value="1.0" />
       <set_variable name="Sector Locked" value="0.0" integer="yes" />
+  <clear_gm_button text="ToIronMoon" />
+  <clear_gm_button text="ToSedrun" />
+  <clear_gm_button text="ToAthorn" />
+  <clear_gm_button text="RMIronMoon" />
+  <set_variable name="Sedrun_Button" value="0.0" integer="yes" />
+  <set_variable name="Sedrun_Button2" value="0.0" integer="yes" />
 
     <set_variable name="_SedrunOnUnloadRan" value="1.0" integer="yes" />
   </event>
@@ -2170,6 +2176,14 @@
 
   </event>
 
+  <event name="Sedrun - Run If On Map Sedrun">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+      <if_variable name="Sedrun_Button2" comparator="NOT" value="1.0" />
+  <set_variable name="Sedrun_Button2" value="1.0" integer="yes" />
+  <set_gm_button text="ToAthorn" x="840" y="150" h="30" w="90" />
+
+  </event>
 
   <event name="Sedrun - Run If In Sector [1]">
     <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
@@ -2177,7 +2191,6 @@
         <if_variable name="Sector" comparator="EQUALS" value="1" />
       <if_variable name="Sedrun_Button" comparator="NOT" value="1.0" />
   <set_gm_button text="ToIronMoon" x="840" y="120" h="30" w="90" />
-  <set_gm_button text="IMRename" x="840" y="150" h="30" w="90" />
   <set_gm_button text="RMIronMoon" x="840" y="180" h="30" w="90" />
   <clear_gm_button text="ToSedrun" />
   <set_variable name="Sedrun_Button" value="1.0" integer="yes" />
@@ -2192,7 +2205,6 @@
   <set_gm_button text="ToSedrun" x="840" y="120" h="30" w="90" />
   <clear_gm_button text="ToIronMoon" />
   <clear_gm_button text="RMIronMoon" />
-  <clear_gm_button text="IMRename" />
   <set_variable name="Sedrun_Button" value="2.0" integer="yes" />
 
   </event>
@@ -2201,20 +2213,15 @@
   <if_variable name="GM_Menu_Clear_All" comparator="GREATER_EQUAL" value="1.0" />
   <clear_gm_button text="ToIronMoon" />
   <clear_gm_button text="ToSedrun" />
+  <clear_gm_button text="ToAthorn" />
   <clear_gm_button text="RMIronMoon" />
-  <clear_gm_button text="IMRename" />
-  <set_variable name="Sedrun_1_Button" value="0.0" integer="yes" />
-</event>
-
-<event name="Iron Moon Rename">
-    <if_gm_button text="IMRename" />
-    <set_ship_text name="*UNKNOWN*" newname="Iron Moon" />
+  <set_variable name="Sedrun_Button" value="0.0" integer="yes" />
+  <set_variable name="Sedrun_Button2" value="0.0" integer="yes" />
 </event>
 
 <event name="Iron Moon Yeet">
     <if_gm_button text="RMIronMoon" />
     <destroy name="Iron Moon" />
-    <destroy name="*UNKNOWN*" />
       <destroy name=" " />
       <destroy name="  " />
       <destroy name=" " />
@@ -2246,14 +2253,6 @@
       <destroy name="" />
       <destroy name="" />
 </event>
-
-  <event name="Sedrun - Run If Not In Sector [1]">
-    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
-        <if_variable name="Sector" comparator="NOT" value="1" />
-      <if_exists name="Iron Moon" />
-  <destroy name="Iron Moon" />
-
-  </event>
 
 <event name="Sedrun Teleport">
   <if_gm_button text="ToIronMoon" />
@@ -2316,12 +2315,31 @@
   <!-- I feel gross for this one -->
   <set_timer name="Sedrun_LockReset" seconds="5" />
 </event>
+
+<event name="Sedrun Teleport to Athorn">
+  <if_gm_button text="ToAthorn" />
+  <set_variable name="Sector Locked" value="0.0" integer="yes" />
+  <set_variable name="Sedrun System" value="3.0" integer="yes" />
+  <set_variable name="System" value="0.0" />
+  <set_variable name="System Settings" value="1.0" />
+  <destroy_near type="all" radius="100000" centerX="50000" centerY="0" centerZ="50000" />
+  <set_variable name="Athorn System" value="1.0" />
+  <set_variable name="Burin to Athorn" value="1.0" />
+  <set_variable name="Sector" value="3" />
+  <set_variable name="shipsInrange" value="0.0" integer="yes" />
+  <set_timer name="Transition" seconds="2" />
+  <set_variable name="ExitorRetreat" value="1.0" />
+  <set_variable name="Gate System" value="0.0" />
+</event>
   
-<event name="Lock Reset">
-  <if_timer_finished name="Sedrun_LockReset" />
+  <event name="Sedrun - Run If On Map Sedrun">
+    <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
+    <if_variable name="Sector" comparator="NOT" value="0.0" />
+      <if_timer_finished name="Sedrun_LockReset" />
   <if_variable name="Sector Locked" value="1.0" comparator="NOT" />
   <set_variable name="Sector Locked" value="1.0" integer="yes" />
-</event>
+
+  </event>
 
   <event name="Sedrun - Run If In Sector [2]">
     <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
