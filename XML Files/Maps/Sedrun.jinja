@@ -18,6 +18,9 @@
 {% set blast_ring_jitter = 300 %}         {# random offset per mine, for a ragged front #}
 {% set blast_rings_kept = 5 %}            {# rings alive at once (band width); older ones are cleared. 0 = keep all. #}
 {% set blast_clear_nebulae = True %}      {# the blast also sweeps nebulae away behind the band #}
+{% set blast_hit_players = True %}        {# a player ship inside the hit zone gets a mine spawned on it, at most one per ring step #}
+{% set blast_hit_rings = 5 %}             {# hit zone = this many newest rings (5 = the whole band, 1 = only the front) #}
+{% set blast_core_name = "    " %}        {# invisible marker at the Moon's centre (four spaces), for distance checks #}
 
 {% set blast = namespace(r_max=0) %}
 {% for cx, cz in [(0, 0), (map_size, 0), (0, map_size), (map_size, map_size)] %}
@@ -40,6 +43,7 @@
   <clear_gm_button text="ToAthorn" />
   <clear_gm_button text="RMIronMoon" />
   <clear_gm_button text="BlowMoon" />
+  <destroy name="{{ blast_core_name }}" />
   <set_variable name="Sedrun_Blast_Ring" value="0.0" integer="yes" />
   <set_variable name="Sedrun_Button" value="0.0" integer="yes" />
   <set_variable name="Sedrun_Button2" value="0.0" integer="yes" />
@@ -149,6 +153,8 @@
    Iron Moon explosion
    Sedrun_Blast_Ring: 0 = idle, 1..N = next ring to spawn, N+1.. = tail (band leaves the map), -1 = done.
    Sedrun_MoonGone: 1 once the Moon has exploded (never reset), so it stays gone when the sector is re-created.
+   Sedrun_Blast_Inner / _Outer: current hit zone (distance from the blast core), updated every ring step.
+   Sedrun_Blast_HitShip<id>: ring step in which that ship was last hit (max. one mine per ship and step).
    The ring fragments around the Moon stay in place as debris.
  #########################}
 
@@ -157,9 +163,25 @@
   <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="0.0" />
   {{ destroyMoonPlanet() }}
   <set_variable name="Sedrun_MoonGone" value="1.0" integer="yes" />
+  <destroy name="{{ blast_core_name }}" />
+  <create type="genericMesh" x="{{ moon_x }}.0" y="0.0" z="{{ moon_z }}.0" name="{{ blast_core_name }}" meshFileName="dat\TSN\USFP\marker.dxs" textureFileName="dat\TSN\USFP\marker.png" colorRed="0.0" colorGreen="0.0" colorBlue="0.0" />
+  <set_object_property property="pushRadius" value="0.0" name="{{ blast_core_name }}" />
+  <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
+  <set_variable name="Sedrun_Blast_Outer" value="0.0" integer="yes" />
+  {% for ship in const.shipConfigs %}
+    <set_variable name="Sedrun_Blast_HitShip{{ ship.id }}" value="0.0" integer="yes" />
+  {% endfor %}
   <set_variable name="Sedrun_Blast_Ring" value="1.0" integer="yes" />
   <set_timer name="Sedrun_Blast" seconds="0" />
 {% endcall %}
+
+{# Hit zone after ring step i: from the inner edge of the oldest counted ring to the outer edge of the newest ring. #}
+{% macro setHitZone(i) %}
+  {% set top = [i, blast_ring_count] | min %}
+  {% set low = [1, top - blast_hit_rings + 1, (i - blast_rings_kept + 1) if blast_rings_kept > 0 else 1] | max %}
+    <set_variable name="Sedrun_Blast_Inner" value="{{ [0, blast_ring_step * (low - 0.5)] | max | int }}.0" integer="yes" />
+    <set_variable name="Sedrun_Blast_Outer" value="{{ (blast_ring_step * top + blast_ring_jitter) | int }}.0" integer="yes" />
+{% endmacro %}
 
 {# Sweep everything of the cleared types within the given radius around the Moon. #}
 {% macro blastClear(radius) %}
@@ -181,6 +203,7 @@
       {{ blastClear(blast_ring_step * (i - blast_rings_kept + 0.5)) }}
     {% endif %}
     <create count="{{ n }}" type="mines" startX="{{ moon_x }}.0" startY="0.0" startZ="{{ moon_z }}.0" radius="{{ r }}" startAngle="0" endAngle="{{ (360 - 360 / n) | int }}" randomRange="{{ blast_ring_jitter }}" />
+    {{ setHitZone(i) }}
     <set_variable name="Sedrun_Blast_Ring" value="{{ i + 1 }}.0" integer="yes" />
     <set_timer name="Sedrun_Blast" seconds="{{ blast_ring_interval_secs }}" />
   {% endcall %}
@@ -195,6 +218,7 @@
     <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="{{ i }}.0" />
     <if_timer_finished name="Sedrun_Blast" />
     {{ blastClear(blast_ring_step * (i - blast_rings_kept + 0.5)) }}
+    {{ setHitZone(i) }}
     <set_variable name="Sedrun_Blast_Ring" value="{{ i + 1 }}.0" integer="yes" />
     <set_timer name="Sedrun_Blast" seconds="{{ blast_ring_interval_secs }}" />
   {% endcall %}
@@ -206,12 +230,34 @@
   {% if blast_rings_kept > 0 %}
     {{ blastClear(blast.r_max + 2 * blast_ring_jitter + 1000) }}
   {% endif %}
+  <destroy name="{{ blast_core_name }}" />
   <set_variable name="Sedrun_Blast_Ring" value="-1.0" integer="yes" />
 {% endcall %}
+
+{# Player ship inside the hit zone: spawn a mine right on it, at most once per ring step. #}
+{% if blast_hit_players %}
+  {% for ship in const.shipConfigs %}
+    {% call sysutil.runIfInSector(g.map, [1]) %}
+      <!-- Iron Moon blast hit check Ship{{ ship.id }} -->
+      <if_variable name="Sedrun_Blast_Ring" comparator="GREATER" value="1.0" />
+      <if_variable name="Sedrun_Blast_HitShip{{ ship.id }}" comparator="NOT" value="Sedrun_Blast_Ring" />
+      <if_exists player_slot="{{ ship.slot }}" />
+      <if_exists name="{{ blast_core_name }}" />
+      <if_distance player_slot1="{{ ship.slot }}" name2="{{ blast_core_name }}" comparator="LESS_EQUAL" value="Sedrun_Blast_Outer" />
+      <if_distance player_slot1="{{ ship.slot }}" name2="{{ blast_core_name }}" comparator="GREATER_EQUAL" value="Sedrun_Blast_Inner" />
+      <get_object_property property="positionX" player_slot="{{ ship.slot }}" variable="Sedrun_Blast_HitX" />
+      <get_object_property property="positionY" player_slot="{{ ship.slot }}" variable="Sedrun_Blast_HitY" />
+      <get_object_property property="positionZ" player_slot="{{ ship.slot }}" variable="Sedrun_Blast_HitZ" />
+      <create count="1" type="mines" startX="Sedrun_Blast_HitX" startY="Sedrun_Blast_HitY" startZ="Sedrun_Blast_HitZ" radius="1" />
+      <set_variable name="Sedrun_Blast_HitShip{{ ship.id }}" value="Sedrun_Blast_Ring" integer="yes" />
+    {% endcall %}
+  {% endfor %}
+{% endif %}
 
 {# Players left sector 1: stop the blast where it is. #}
 {% call sysutil.runIfNotInSector(g.map, [1]) %}
   <if_variable name="Sedrun_Blast_Ring" comparator="NOT" value="0.0" />
+  <destroy name="{{ blast_core_name }}" />
   <set_variable name="Sedrun_Blast_Ring" value="0.0" integer="yes" />
 {% endcall %}
 
