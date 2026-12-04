@@ -19,7 +19,8 @@
 {% set blast_rings_kept = 5 %}            {# rings alive at once (band width); older ones are cleared. 0 = keep all. #}
 {% set blast_clear_nebulae = True %}      {# the blast also sweeps nebulae away behind the band #}
 {% set blast_hit_players = True %}        {# a player ship inside the hit zone gets a mine spawned on it, at most one per ring step #}
-{% set blast_hit_rings = 5 %}             {# hit zone = this many newest rings (5 = the whole band, 1 = only the front) #}
+{% set blast_hit_inside = True %}         {# hit zone = everything inside the newest ring, incl. the cleared area behind the band (counters outrunning it at warp) #}
+{% set blast_hit_rings = 5 %}             {# only if blast_hit_inside is off: hit zone = this many newest rings (5 = the whole band, 1 = only the front) #}
 {% set blast_core_name = "    " %}        {# invisible marker at the Moon's centre (four spaces), for distance checks #}
 
 {% set blast = namespace(r_max=0) %}
@@ -175,11 +176,12 @@
   <set_timer name="Sedrun_Blast" seconds="0" />
 {% endcall %}
 
-{# Hit zone after ring step i: from the inner edge of the oldest counted ring to the outer edge of the newest ring. #}
+{# Hit zone after ring step i: up to the outer edge of the newest ring; from the centre (blast_hit_inside) or from the inner edge of the oldest counted ring. #}
 {% macro setHitZone(i) %}
   {% set top = [i, blast_ring_count] | min %}
   {% set low = [1, top - blast_hit_rings + 1, (i - blast_rings_kept + 1) if blast_rings_kept > 0 else 1] | max %}
-    <set_variable name="Sedrun_Blast_Inner" value="{{ [0, blast_ring_step * (low - 0.5)] | max | int }}.0" integer="yes" />
+  {% set inner = 0 if blast_hit_inside else [0, blast_ring_step * (low - 0.5)] | max %}
+    <set_variable name="Sedrun_Blast_Inner" value="{{ inner | int }}.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="{{ (blast_ring_step * top + blast_ring_jitter) | int }}.0" integer="yes" />
 {% endmacro %}
 

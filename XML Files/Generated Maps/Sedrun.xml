@@ -1917,7 +1917,7 @@
 
 
 
-                                                                             
+                                                                                      
 
   <event name="Sedrun - Run On Load">
     <if_variable name="Sedrun System" comparator="GREATER" value="0.0" />
@@ -2313,7 +2313,7 @@
     <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="1.0" />
     <if_timer_finished name="Sedrun_Blast" />
     <create count="13" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="2655" startAngle="0" endAngle="332" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="1327.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="2955.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="2.0" integer="yes" />
@@ -2328,7 +2328,7 @@
     <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="2.0" />
     <if_timer_finished name="Sedrun_Blast" />
     <create count="27" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="5310" startAngle="0" endAngle="346" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="1327.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="5610.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="3.0" integer="yes" />
@@ -2343,7 +2343,7 @@
     <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="3.0" />
     <if_timer_finished name="Sedrun_Blast" />
     <create count="41" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="7965" startAngle="0" endAngle="351" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="1327.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="8265.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="4.0" integer="yes" />
@@ -2358,7 +2358,7 @@
     <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="4.0" />
     <if_timer_finished name="Sedrun_Blast" />
     <create count="55" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="10620" startAngle="0" endAngle="353" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="1327.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="10920.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="5.0" integer="yes" />
@@ -2373,7 +2373,7 @@
     <if_variable name="Sedrun_Blast_Ring" comparator="EQUALS" value="5.0" />
     <if_timer_finished name="Sedrun_Blast" />
     <create count="69" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="13275" startAngle="0" endAngle="354" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="1327.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="13575.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="6.0" integer="yes" />
@@ -2391,7 +2391,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="3982" />
 
     <create count="83" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="15930" startAngle="0" endAngle="355" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="3982.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="16230.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="7.0" integer="yes" />
@@ -2409,7 +2409,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="6637" />
 
     <create count="97" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="18585" startAngle="0" endAngle="356" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="6637.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="18885.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="8.0" integer="yes" />
@@ -2427,7 +2427,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="9292" />
 
     <create count="111" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="21241" startAngle="0" endAngle="356" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="9292.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="21541.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="9.0" integer="yes" />
@@ -2445,7 +2445,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="11948" />
 
     <create count="125" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="23896" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="11948.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="24196.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="10.0" integer="yes" />
@@ -2463,7 +2463,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="14603" />
 
     <create count="139" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="26551" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="14603.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="26851.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="11.0" integer="yes" />
@@ -2481,7 +2481,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="17258" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="29206" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="17258.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="29506.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="12.0" integer="yes" />
@@ -2499,7 +2499,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="19913" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="31861" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="19913.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="32161.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="13.0" integer="yes" />
@@ -2517,7 +2517,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="22568" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="34516" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="22568.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="34816.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="14.0" integer="yes" />
@@ -2535,7 +2535,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="25223" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="37171" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="25223.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="37471.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="15.0" integer="yes" />
@@ -2553,7 +2553,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="27878" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="39826" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="27878.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="40126.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="16.0" integer="yes" />
@@ -2571,7 +2571,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="30533" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="42482" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="30533.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="42782.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="17.0" integer="yes" />
@@ -2589,7 +2589,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="33189" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="45137" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="33189.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="45437.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="18.0" integer="yes" />
@@ -2607,7 +2607,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="35844" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="47792" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="35844.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="48092.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="19.0" integer="yes" />
@@ -2625,7 +2625,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="38499" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="50447" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="38499.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="50747.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="20.0" integer="yes" />
@@ -2643,7 +2643,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="41154" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="53102" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="41154.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="53402.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="21.0" integer="yes" />
@@ -2661,7 +2661,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="43809" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="55757" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="43809.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="56057.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="22.0" integer="yes" />
@@ -2679,7 +2679,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="46464" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="58412" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="46464.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="58712.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="23.0" integer="yes" />
@@ -2697,7 +2697,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="49119" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="61067" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="49119.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="61367.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="24.0" integer="yes" />
@@ -2715,7 +2715,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="51774" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="63723" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="51774.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="64023.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="25.0" integer="yes" />
@@ -2733,7 +2733,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="54430" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="66378" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="54430.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="66678.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="26.0" integer="yes" />
@@ -2751,7 +2751,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="57085" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="69033" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="57085.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="69333.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="27.0" integer="yes" />
@@ -2769,7 +2769,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="59740" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="71688" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="59740.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="71988.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="28.0" integer="yes" />
@@ -2787,7 +2787,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="62395" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="74343" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="62395.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="74643.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="29.0" integer="yes" />
@@ -2805,7 +2805,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="65050" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="76998" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="65050.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="77298.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="30.0" integer="yes" />
@@ -2823,7 +2823,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="67705" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="79653" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="67705.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="79953.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="31.0" integer="yes" />
@@ -2841,7 +2841,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="70360" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="82308" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="70360.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="82608.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="32.0" integer="yes" />
@@ -2859,7 +2859,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="73015" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="84964" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="73015.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="85264.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="33.0" integer="yes" />
@@ -2877,7 +2877,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="75671" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="87619" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="75671.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="87919.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="34.0" integer="yes" />
@@ -2895,7 +2895,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="78326" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="90274" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="78326.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="90574.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="35.0" integer="yes" />
@@ -2913,7 +2913,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="80981" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="92929" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="80981.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="93229.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="36.0" integer="yes" />
@@ -2931,7 +2931,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="83636" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="95584" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="83636.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="95884.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="37.0" integer="yes" />
@@ -2949,7 +2949,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="86291" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="98239" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="86291.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="98539.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="38.0" integer="yes" />
@@ -2967,7 +2967,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="88946" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="100894" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="88946.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="101194.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="39.0" integer="yes" />
@@ -2985,7 +2985,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="91601" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="103549" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="91601.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="103849.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="40.0" integer="yes" />
@@ -3003,7 +3003,7 @@
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="94256" />
 
     <create count="150" type="mines" startX="22782.0" startY="0.0" startZ="72917.0" radius="106205" startAngle="0" endAngle="357" randomRange="300" />
-        <set_variable name="Sedrun_Blast_Inner" value="94256.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="106505.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="41.0" integer="yes" />
@@ -3021,7 +3021,7 @@
         <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="96912" />
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="96912" />
 
-        <set_variable name="Sedrun_Blast_Inner" value="96912.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="106505.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="42.0" integer="yes" />
@@ -3038,7 +3038,7 @@
         <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="99567" />
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="99567" />
 
-        <set_variable name="Sedrun_Blast_Inner" value="99567.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="106505.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="43.0" integer="yes" />
@@ -3055,7 +3055,7 @@
         <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="102222" />
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="102222" />
 
-        <set_variable name="Sedrun_Blast_Inner" value="102222.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="106505.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="44.0" integer="yes" />
@@ -3072,7 +3072,7 @@
         <destroy_near type="mines" centerX="22782" centerY="0" centerZ="72917" radius="104877" />
       <destroy_near type="nebulas" centerX="22782" centerY="0" centerZ="72917" radius="104877" />
 
-        <set_variable name="Sedrun_Blast_Inner" value="104877.0" integer="yes" />
+        <set_variable name="Sedrun_Blast_Inner" value="0.0" integer="yes" />
     <set_variable name="Sedrun_Blast_Outer" value="106505.0" integer="yes" />
 
     <set_variable name="Sedrun_Blast_Ring" value="45.0" integer="yes" />
