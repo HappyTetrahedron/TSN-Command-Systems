@@ -57,16 +57,18 @@
 {% call(ship) createMenu("Main", 1) %}
     {{ button("Request Cargo & Personnel Status", ship) }}
     {{ button("Shuttle Bay", ship) }}
+    {{ button("Quartermaster", ship) }}
     {{ button("Ship Modules", ship) }}
 {% endcall %}
 {% call(ship) destroyMenu("Main", 1) %}
     {{ destroybutton("Request Cargo & Personnel Status", ship) }}
     {{ destroybutton("Shuttle Bay", ship) }}
+    {{ destroybutton("Quartermaster", ship) }}
     {{ destroybutton("Ship Modules", ship) }}
 {% endcall %}
 
 {% call(ship) createMenu("ShuttleOps", 2) %}
-    {{ button("Back to Main Menu", ship) }}
+    {{ button("End Call: Shuttle Bay", ship) }}
     {{ button("Shuttle Status", ship) }}
     {{ button("Unload Shuttle", ship) }}
     {% for cargo in const.cargoTypes if not cargo.is_nothing %}
@@ -75,7 +77,7 @@
     {% endfor %}
 {% endcall %}
 {% call(ship) destroyMenu("ShuttleOps", 2) %}
-    {{ destroybutton("Back to Main Menu", ship) }}
+    {{ destroybutton("End Call: Shuttle Bay", ship) }}
     {{ destroybutton("Shuttle Status", ship) }}
     {{ destroybutton("Unload Shuttle", ship) }}
     {% for cargo in const.cargoTypes if not cargo.is_nothing %}
@@ -84,11 +86,23 @@
 {% endcall %}
 
 {% call(ship) createMenu("ShipModules", 3) %}
-    {{ button("Return to Main Menu", ship) }}
+    {{ button("Close 'Ship Modules'", ship) }}
 {% endcall %}
 {% call(ship) destroyMenu("ShipModules", 3) %}
-    {{ destroybutton("Return to Main Menu", ship) }}
+    {{ destroybutton("Close 'Ship Modules'", ship) }}
 {% endcall %}
+
+{% call(ship) createMenu("Quartermaster", 4) %}
+    {{ button("End Call: Quartermaster", ship) }}
+    {{ button("Charge Energy Cell (-100 ENR)", ship) }}
+    {{ button("Discharge Energy Cell (+80 ENR)", ship) }}
+{% endcall %}
+{% call(ship) destroyMenu("Quartermaster", 4) %}
+    {{ destroybutton("End Call: Quartermaster", ship) }}
+    {{ destroybutton("Charge Energy Cell (-100 ENR)", ship) }}
+    {{ destroybutton("Discharge Energy Cell (+80 ENR)", ship) }}
+{% endcall %}
+
 
 {% call(ship) onButtonPress("Shuttle Bay") %}
   {{ setMenuVariable(ship, 2) }}
@@ -97,14 +111,17 @@
 {% call(ship) onButtonPress("Ship Modules") %}
   {{ setMenuVariable(ship, 3) }}
 {% endcall %}
+{% call(ship) onButtonPress("Quartermaster") %}
+  {{ setMenuVariable(ship, 4) }}
+{% endcall %}
 
-{% call(ship) onButtonPress("Back to Main Menu") %}
+{% call(ship) onButtonPress("Close 'Ship Modules'") %}
   {{ setMenuVariable(ship, 1) }}
 {% endcall %}
-{% call(ship) onButtonPress("Return to Main Menu") %}
+{% call(ship) onButtonPress("End Call: Shuttle Bay") %}
   {{ setMenuVariable(ship, 1) }}
 {% endcall %}
-{% call(ship) onButtonPress("Go to Main Menu") %}
+{% call(ship) onButtonPress("End Call: Quartermaster") %}
   {{ setMenuVariable(ship, 1) }}
 {% endcall %}
 
@@ -135,7 +152,7 @@
     {% for caller in retrieve("commStatusLines") %}
       {% do lines.append(caller(ship)|trim) %}
     {% endfor %}
-    <incoming_comms_text from="CHANNEL {{ ship.id }}" sideValue="playerSide" type="STATUS">There are |Ship{{ ship.id }}MarineTeams| marine teams ready to be deployed.^There are |Ship{{ ship.id }}EngineerTeams| teams of engineers ready to be deployed.^There are |Ship{{ ship.id }}MedicTeams| medical teams ready to be deployed.^We have |Ship{{ ship.id }}Cargos| units of cargo.^Aboard, we have supplies of |Ship{{ ship.id }}CommsRelays| Comms relays and |Ship{{ ship.id }}SensorBuoys| Sensor buoys equipped and ready to be deployed.^{{ lines|join("^") }}</incoming_comms_text>
+    <incoming_comms_text from="CHANNEL {{ ship.id }}" sideValue="playerSide" type="STATUS">There are |Ship{{ ship.id }}MarineTeams| marine teams ready to be deployed.^There are |Ship{{ ship.id }}EngineerTeams| teams of engineers ready to be deployed.^There are |Ship{{ ship.id }}MedicTeams| medical teams ready to be deployed.^We have |Ship{{ ship.id }}Cargos| units of cargo and |Ship{{ship.id}}EnrCel| Energy Cells.^Aboard, we have supplies of |Ship{{ ship.id }}CommsRelays| Comms relays and |Ship{{ ship.id }}SensorBuoys| Sensor buoys equipped and ready to be deployed.^{{ lines|join("^") }}</incoming_comms_text>
 {% endcall %}
 
 {% for cargo in const.cargoTypes %}
@@ -153,4 +170,85 @@
         <set_variable name="OperationType" value="{{ cargo.loadOp }}.0" integer="yes" />
     {% endcall %}
 
+{% endfor %}
+
+{########################
+   Energy Cell Conversion
+   ########################}
+
+{% call(ship) onButtonPress("Charge Energy Cell (-100 ENR)") %}
+    <if_exists player_slot="{{ ship.slot }}" />
+    <if_variable name="Ship{{ ship.id }}ChargingCell" comparator="NOT" value="0.0" />
+
+    <incoming_comms_text from="{{ ship.name }} Quartermaster" sideValue="playerSide" type="STATUS">Hold on, Chief, we're already working on your previous order! Please stand by.</incoming_comms_text>
+{% endcall %}
+
+{% call(ship) onButtonPress("Charge Energy Cell (-100 ENR)") %}
+    <if_exists player_slot="{{ ship.slot }}" />
+    <if_object_property player_slot="{{ ship.slot }}" property="energy" comparator="LESS" value="100" />
+    <if_variable name="Ship{{ ship.id }}ChargingCell" comparator="EQUALS" value="0.0" />
+
+    <incoming_comms_text from="{{ ship.name }} Quartermaster" sideValue="playerSide" type="STATUS">Negative. Your energy reserve is too low for us to charge a cell.</incoming_comms_text>
+{% endcall %}
+
+{% call(ship) onButtonPress("Charge Energy Cell (-100 ENR)") %}
+    <if_exists player_slot="{{ ship.slot }}" />
+    <if_variable name="Ship{{ ship.id }}ChargingCell" comparator="EQUALS" value="0.0" />
+    <if_object_property player_slot="{{ ship.slot }}" property="energy" comparator="GREATER_EQUAL" value="100" />
+
+    <addto_object_property value="-100" property="energy" player_slot="{{ ship.slot }}" />
+    <incoming_comms_text from="{{ ship.name }} Quartermaster" sideValue="playerSide" type="STATUS">Orders received. We'll charge an energy cell from your ship's energy reserve.</incoming_comms_text>
+    <warning_popup_message message="Charging Energy Cell" consoles="MC" player_slot="{{ ship.slot }}" />
+    <set_timer name="CellOps" seconds="5" />
+    <set_variable name="Ship{{ ship.id }}ChargingCell" value="1.0" integer="yes" />
+{% endcall %}
+
+{% call(ship) onButtonPress("Discharge Energy Cell (+80 ENR)") %}
+    <if_exists player_slot="{{ ship.slot }}" />
+    <if_variable name="Ship{{ ship.id }}ChargingCell" comparator="NOT" value="0.0" />
+
+    <incoming_comms_text from="{{ ship.name }} Quartermaster" sideValue="playerSide" type="STATUS">Hold on, Chief, we're already working on your previous order! Please stand by.</incoming_comms_text>
+{% endcall %}
+
+{% call(ship) onButtonPress("Discharge Energy Cell (+80 ENR)") %}
+    <if_exists player_slot="{{ ship.slot }}" />
+    <if_variable name="Ship{{ ship.id }}EnrCel" comparator="LESS_EQUAL" value="0.0" />
+    <if_variable name="Ship{{ ship.id }}ChargingCell" comparator="EQUALS" value="0.0" />
+
+    <incoming_comms_text from="{{ ship.name }} Quartermaster" sideValue="playerSide" type="STATUS">Negative. We don't have any Energy Cells to discharge.</incoming_comms_text>
+{% endcall %}
+
+{% call(ship) onButtonPress("Discharge Energy Cell (+80 ENR)") %}
+    <if_exists player_slot="{{ ship.slot }}" />
+    <if_variable name="Ship{{ ship.id }}EnrCel" comparator="GREATER" value="0.0" />
+    <if_variable name="Ship{{ ship.id }}ChargingCell" comparator="EQUALS" value="0.0" />
+
+    <set_variable name="Ship{{ ship.id }}EnrCel" value="Ship{{ ship.id }}EnrCel-1" integer="yes" />
+    <incoming_comms_text from="{{ ship.name }} Quartermaster" sideValue="playerSide" type="STATUS">Orders received. We'll discharge an energy cell into your ship's energy reserve.</incoming_comms_text>
+    <warning_popup_message message="Discharging Energy Cell" consoles="MC" player_slot="{{ ship.slot }}" />
+    <set_timer name="CellOps" seconds="5" />
+    <set_variable name="Ship{{ ship.id }}ChargingCell" value="-1.0" integer="yes" />
+{% endcall %}
+
+{% for ship in const.shipConfigs %}
+  <event name="Ship{{ ship.id }} Charge Cell">
+    <if_exists player_slot="{{ ship.slot }}" />
+    <if_timer_finished name="CellOps" />
+    <if_variable name="Ship{{ ship.id }}ChargingCell" comparator="EQUALS" value="1.0" />
+
+    <set_variable name="Ship{{ ship.id }}EnrCel" value="Ship{{ ship.id }}EnrCel+1" integer="yes" />
+    <incoming_comms_text from="{{ ship.name }} Quartermaster" sideValue="playerSide" type="STATUS">Energy Cell is charged and ready!</incoming_comms_text>
+    <warning_popup_message message="Energy Cell charged" consoles="MC" player_slot="{{ ship.slot }}" />
+    <set_variable name="Ship{{ ship.id }}ChargingCell" value="0.0" integer="yes" />
+  </event>
+  <event name="Ship{{ ship.id }} Discharge Cell">
+    <if_exists player_slot="{{ ship.slot }}" />
+    <if_timer_finished name="CellOps" />
+    <if_variable name="Ship{{ ship.id }}ChargingCell" comparator="EQUALS" value="-1.0" />
+
+    <addto_object_property value="80" property="energy" player_slot="{{ ship.slot }}" />
+    <incoming_comms_text from="{{ ship.name }} Quartermaster" sideValue="playerSide" type="STATUS">Energy Cell is discharged and the energy was added to your supply!</incoming_comms_text>
+    <warning_popup_message message="Energy Cell discharged" consoles="MC" player_slot="{{ ship.slot }}" />
+    <set_variable name="Ship{{ ship.id }}ChargingCell" value="0.0" integer="yes" />
+  </event>
 {% endfor %}

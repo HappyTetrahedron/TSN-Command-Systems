@@ -126,6 +126,25 @@
       },
     },
     {
+      "name": "Energy Cell",
+      "api_name": "batteries",
+      "variable": "EnrCel",
+      "loadOp": "8",
+      "id": "8",
+      "default_count": 0,
+      "rv": {
+        "drop": 12,
+        "pickup": 13,
+      },
+      "model": {
+        "mesh": "dat\\TSN\\USFP\\cargoPod.dxs",
+        "tex": "dat\\TSN\\USFP\\CargoPod.png",
+      },
+      "properties": {
+        "artScale": 0.035
+      },
+    },
+    {
       "name": "Comms Relay",
       "api_name": "commsrelays",
       "variable": "CommsRelays",
