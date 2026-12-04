@@ -360,8 +360,6 @@
     <destroy name="Multada Denabite" />
     <destroy name="Nautri Ores" />
     <destroy name="Acantha I" />
-    <set_variable name="Acantha System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -519,8 +517,6 @@
     <destroy name="SB-112" />
     <destroy name="CR-982" />
     <destroy name="Acantha II" />
-    <set_variable name="Acantha System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -614,8 +610,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Acantha System" comparator="EQUALS" value="3.0" />
     <destroy name="Acantha III" />
-    <set_variable name="Acantha System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -766,8 +760,6 @@
     <destroy name="Truda Mining" />
     <destroy name="Zorazi Mining" />
     <destroy name="Acantha IV" />
-    <set_variable name="Acantha System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1141,8 +1133,6 @@
     <destroy name="Utimni" />
     <destroy name="Ozkal" />
     <destroy name="Acantha V" />
-    <set_variable name="Acantha System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1295,8 +1285,6 @@
         <destroy name="Ladna Labs" />
     <destroy name="Nessin" />
     <destroy name="Acantha VI" />
-    <set_variable name="Acantha System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1397,8 +1385,6 @@
         <destroy name="Betos Bazaar" />
     <destroy name="Onzi Oasis" />
     <destroy name="Acantha VII" />
-    <set_variable name="Acantha System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1535,8 +1521,6 @@
     <destroy name="Quee" />
     <destroy name="Gi'Yanu Mall" />
     <destroy name="Acantha VIII" />
-    <set_variable name="Acantha System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1830,8 +1814,6 @@
     <destroy name="Nuzeli" />
     <destroy name="Yimsu" />
     <destroy name="Acantha IX" />
-    <set_variable name="Acantha System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1861,3 +1843,9 @@
   </event>
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Acantha System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Acantha System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>

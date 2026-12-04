@@ -151,8 +151,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Helios System" comparator="EQUALS" value="3.0" />
     <destroy name="Helios I" />
-    <set_variable name="Helios System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -481,8 +479,6 @@
     <destroy name="WP-48T" />
     <destroy name="WP-92Q" />
     <destroy name="Helios II" />
-    <set_variable name="Helios System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -794,8 +790,6 @@
     <destroy name="Procanthi" />
     <destroy name="Procanthi SY" />
     <destroy name="Helios III" />
-    <set_variable name="Helios System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1142,8 +1136,6 @@
         <destroy name="Castor Gate" />
     <destroy name="Polydeukes Market" />
     <destroy name="Helios IV" />
-    <set_variable name="Helios System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1428,8 +1420,6 @@
     <destroy name="Helios Memorial" />
     <destroy name="Helios Habitat" />
     <destroy name="Helios V" />
-    <set_variable name="Helios System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1569,8 +1559,6 @@
     <destroy name="WP-52A" />
     <destroy name="WP-81K" />
     <destroy name="Helios VI" />
-    <set_variable name="Helios System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1679,8 +1667,6 @@
     <destroy name="Nyx Denabite" />
     <destroy name="Brontes Ores" />
     <destroy name="Helios VII" />
-    <set_variable name="Helios System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1997,8 +1983,6 @@
         <destroy name="Atilia Gate" />
     <destroy name="Zarkov Labs" />
     <destroy name="Helios VIII" />
-    <set_variable name="Helios System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2116,10 +2100,14 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Helios System" comparator="EQUALS" value="3.0" />
     <destroy name="Helios IX" />
-    <set_variable name="Helios System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Helios System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Helios System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>

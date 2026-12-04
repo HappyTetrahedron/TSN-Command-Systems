@@ -356,8 +356,6 @@
     <destroy name="WP-123J" />
     <destroy name="WP-67U" />
     <destroy name="Tibur I" />
-    <set_variable name="Tibur System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -589,8 +587,6 @@
     <destroy name="Tibur Mall" />
     <destroy name="Alders Council" />
     <destroy name="Tibur II" />
-    <set_variable name="Tibur System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -941,8 +937,6 @@
     <destroy name="--" />
     <destroy name="DMZ" />
     <destroy name="Tibur III" />
-    <set_variable name="Tibur System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1112,8 +1106,6 @@
     <destroy name="WP-101E" />
     <destroy name="SY-42" />
     <destroy name="Tibur IV" />
-    <set_variable name="Tibur System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1477,8 +1469,6 @@
         <destroy name="Keltor Gate" />
     <destroy name="Grand Emporium" />
     <destroy name="Tibur V" />
-    <set_variable name="Tibur System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1631,8 +1621,6 @@
         <destroy name="SB-87" />
     <destroy name="CR-66" />
     <destroy name="Tibur VI" />
-    <set_variable name="Tibur System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1925,8 +1913,6 @@
         <destroy name="Atilia Gate" />
     <destroy name="Interstellar Spas" />
     <destroy name="Tibur VII" />
-    <set_variable name="Tibur System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2291,8 +2277,6 @@
     <destroy name="WP-89W" />
     <destroy name="WP-104Z" />
     <destroy name="Tibur VIII" />
-    <set_variable name="Tibur System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2410,10 +2394,14 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Tibur System" comparator="EQUALS" value="3.0" />
     <destroy name="Tibur IX" />
-    <set_variable name="Tibur System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Tibur System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Tibur System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>

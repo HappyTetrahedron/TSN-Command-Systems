@@ -149,8 +149,6 @@
     <if_variable name="Onwia System" comparator="EQUALS" value="3.0" />
       <destroy name="K'za" />
     <destroy name="Onwia I" />
-    <set_variable name="Onwia System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -270,8 +268,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Onwia System" comparator="EQUALS" value="3.0" />
     <destroy name="Onwia II" />
-    <set_variable name="Onwia System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -371,8 +367,6 @@
     <destroy name="Ya-er Military Base" />
     <destroy name="Anza Markets" />
     <destroy name="Onwia III" />
-    <set_variable name="Onwia System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -498,8 +492,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Onwia System" comparator="EQUALS" value="3.0" />
     <destroy name="Onwia IV" />
-    <set_variable name="Onwia System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1020,8 +1012,6 @@
     <destroy name="Ximni Factories" />
     <destroy name="MOONMoon" />
     <destroy name="Onwia V" />
-    <set_variable name="Onwia System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1167,8 +1157,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Onwia System" comparator="EQUALS" value="3.0" />
     <destroy name="Onwia VI" />
-    <set_variable name="Onwia System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1262,8 +1250,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Onwia System" comparator="EQUALS" value="3.0" />
     <destroy name="Onwia VII" />
-    <set_variable name="Onwia System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1392,8 +1378,6 @@
         <destroy name="Gzhr" />
     <destroy name="Ishka Gasses" />
     <destroy name="Onwia VIII" />
-    <set_variable name="Onwia System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1487,10 +1471,14 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Onwia System" comparator="EQUALS" value="3.0" />
     <destroy name="Onwia IX" />
-    <set_variable name="Onwia System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Onwia System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Onwia System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>

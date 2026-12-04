@@ -363,8 +363,6 @@
     <destroy name="Arvo Transport" />
     <destroy name="Jhohara Gate" />
     <destroy name="Vrae I" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -715,8 +713,6 @@
         <destroy name="Defense Grid C" />
     <destroy name="Il'Is'Kar Gate" />
     <destroy name="Vrae II" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -878,8 +874,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Vrae System" comparator="EQUALS" value="3.0" />
     <destroy name="Vrae III" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -981,8 +975,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Vrae System" comparator="EQUALS" value="3.0" />
     <destroy name="Vrae IV" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1147,8 +1139,6 @@
     <destroy name="Shnikshnak Transport" />
     <destroy name="Inzisda Transport" />
     <destroy name="Vrae V" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1331,8 +1321,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Vrae System" comparator="EQUALS" value="3.0" />
     <destroy name="Vrae VI" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1820,8 +1808,6 @@
        <destroy name="PULSARVrae Pulsar" />
     <destroy name="Khoros Gate" />
     <destroy name="Vrae VII" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2205,8 +2191,6 @@
     <destroy name="Ganchez" />
     <destroy name="Athorn Gate" />
     <destroy name="Vrae VIII" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2538,8 +2522,6 @@
     <destroy name="Ka'Morlin Gate" />
     <destroy name="So Transport" />
     <destroy name="Vrae IX" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2726,8 +2708,6 @@
     <destroy name="C1" />
     <destroy name="C2" />
     <destroy name="Vrae X" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2857,8 +2837,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Vrae System" comparator="EQUALS" value="3.0" />
     <destroy name="Vrae XI" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2952,13 +2930,17 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Vrae System" comparator="EQUALS" value="3.0" />
     <destroy name="Vrae XII" />
-    <set_variable name="Vrae System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Vrae System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Vrae System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>
 
 
   <event name="Vrae - Run On Load">

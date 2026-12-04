@@ -535,8 +535,6 @@
     <destroy name="Watchful Eye" />
     <destroy name="Formidable Mission" />
     <destroy name="Sedrun I" />
-    <set_variable name="Sedrun System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1905,13 +1903,17 @@
     <destroy name="Rac35: mult1ple" />
     <destroy name="5h311 4cce55" />
     <destroy name="Sedrun II" />
-    <set_variable name="Sedrun System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Sedrun System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Sedrun System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>
 
 
 

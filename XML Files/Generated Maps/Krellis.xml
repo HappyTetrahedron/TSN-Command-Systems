@@ -363,8 +363,6 @@
     <destroy name="Defense Platform 2" />
     <destroy name="Defense Platform 3" />
     <destroy name="Krellis I" />
-    <set_variable name="Krellis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -600,8 +598,6 @@
     <destroy name="Onshi Mining" />
     <destroy name="Defense Platform 4" />
     <destroy name="Krellis II" />
-    <set_variable name="Krellis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -707,8 +703,6 @@
     <destroy name="P'Gel Metals" />
     <destroy name="Uxa Base" />
     <destroy name="Krellis III" />
-    <set_variable name="Krellis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -832,8 +826,6 @@
     <if_variable name="Krellis System" comparator="EQUALS" value="3.0" />
       <destroy name="Turkeshi Mines" />
     <destroy name="Krellis IV" />
-    <set_variable name="Krellis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1018,8 +1010,6 @@
     <if_variable name="Krellis System" comparator="EQUALS" value="3.0" />
       <destroy name="O'o-Fada" />
     <destroy name="Krellis V" />
-    <set_variable name="Krellis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1141,8 +1131,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Krellis System" comparator="EQUALS" value="3.0" />
     <destroy name="Krellis VI" />
-    <set_variable name="Krellis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1253,8 +1241,6 @@
     <destroy name="Ungswor Base" />
     <destroy name="Zol-Quen Base" />
     <destroy name="Krellis VII" />
-    <set_variable name="Krellis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1573,8 +1559,6 @@
         <destroy name="Erowis Gate" />
     <destroy name="On-Ansi Base" />
     <destroy name="Krellis VIII" />
-    <set_variable name="Krellis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1705,10 +1689,14 @@
     <destroy name="Ootath Base" />
     <destroy name="Re'eya Base" />
     <destroy name="Krellis IX" />
-    <set_variable name="Krellis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Krellis System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Krellis System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>

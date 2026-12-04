@@ -257,8 +257,6 @@
     <destroy name="Khoros Watchpost" />
     <destroy name="PLANETKhoros" />
     <destroy name="Khoros I" />
-    <set_variable name="Khoros System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -391,8 +389,6 @@
         <destroy name="Blackhole" />
     <destroy name="Mrianath" />
     <destroy name="Khoros II" />
-    <set_variable name="Khoros System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -681,8 +677,6 @@
         <destroy name="Mria Gate" />
     <destroy name="Ingal Post" />
     <destroy name="Khoros III" />
-    <set_variable name="Khoros System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1023,8 +1017,6 @@
         <destroy name="Eulis Gate" />
     <destroy name="Yadina Post" />
     <destroy name="Khoros IV" />
-    <set_variable name="Khoros System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1221,8 +1213,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Khoros System" comparator="EQUALS" value="3.0" />
     <destroy name="Khoros V" />
-    <set_variable name="Khoros System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1346,8 +1336,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Khoros System" comparator="EQUALS" value="3.0" />
     <destroy name="Khoros VI" />
-    <set_variable name="Khoros System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1450,8 +1438,6 @@
     <destroy name="Joab Minerals" />
     <destroy name="Misha Denabite" />
     <destroy name="Khoros VII" />
-    <set_variable name="Khoros System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1792,8 +1778,6 @@
     <destroy name="Vraenath" />
     <destroy name="Chachatz" />
     <destroy name="Khoros VIII" />
-    <set_variable name="Khoros System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1915,10 +1899,14 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Khoros System" comparator="EQUALS" value="3.0" />
     <destroy name="Khoros IX" />
-    <set_variable name="Khoros System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Khoros System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Khoros System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>

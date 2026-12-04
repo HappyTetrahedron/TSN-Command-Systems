@@ -317,8 +317,6 @@
     <if_variable name="Waypoint 52 System" comparator="EQUALS" value="3.0" />
       <destroy name="Atlantis Gate" />
     <destroy name="Waypoint 52 I" />
-    <set_variable name="Waypoint 52 System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -597,8 +595,6 @@
     <if_variable name="Waypoint 52 System" comparator="EQUALS" value="3.0" />
       <destroy name="Volantis Gate" />
     <destroy name="Waypoint 52 II" />
-    <set_variable name="Waypoint 52 System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -628,3 +624,9 @@
   </event>
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Waypoint 52 System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Waypoint 52 System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>

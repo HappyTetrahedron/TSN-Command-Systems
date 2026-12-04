@@ -364,8 +364,6 @@
     <destroy name="B4" />
     <destroy name="Vrae Gate" />
     <destroy name="Athorn I" />
-    <set_variable name="Athorn System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -726,8 +724,6 @@
     <destroy name="PIRA" />
     <destroy name="PIRA" />
     <destroy name="Athorn II" />
-    <set_variable name="Athorn System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -960,8 +956,6 @@
     <destroy name="PIRA" />
     <destroy name="PIRA" />
     <destroy name="Athorn III" />
-    <set_variable name="Athorn System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1178,8 +1172,6 @@
     <destroy name="PIRA" />
     <destroy name="PIRA" />
     <destroy name="Athorn IV" />
-    <set_variable name="Athorn System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1288,8 +1280,6 @@
     <destroy name="PIRA" />
     <destroy name="PIRA" />
     <destroy name="Athorn V" />
-    <set_variable name="Athorn System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1585,8 +1575,6 @@
     <destroy name="B3" />
     <destroy name="Helios Gate" />
     <destroy name="Athorn VI" />
-    <set_variable name="Athorn System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1616,3 +1604,9 @@
   </event>
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Athorn System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Athorn System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>

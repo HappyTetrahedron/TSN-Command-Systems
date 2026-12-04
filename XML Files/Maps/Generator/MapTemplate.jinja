@@ -73,7 +73,7 @@
       {{ macros.transitionEvent(t, i+1, sys.name, sys.width, sys.height) }}
     {% endfor %}
     
-    {# Careful: order matters! For reasons I'm currently too tired to grasp, the "Initiate Jump" event must come before the sector entity events, or the sector doesn't get cleared correctly when jumping out. #}
+    {# Careful: order matters! The "Initiate Jump" event must come before the sector entity events, or the sector doesn't get cleared correctly. Partial Order: Initiate Jump -> destroyEvent (for correct sector) -> destroyFinalizerEvent. #}
     {% if sec.get("gateTarget", {}).get("system") %}
       {{ macros.jumpGateEvents(sys.name, sec.gateTarget.system, i+1, sec.gateTarget.sector) }}
     {% endif %}
@@ -90,3 +90,5 @@
     {% endif %}
 
   {% endfor %}
+
+  {{ macros.destroyFinalizerEvent(sys.name) }}

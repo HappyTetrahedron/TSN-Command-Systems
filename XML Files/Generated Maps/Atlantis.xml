@@ -377,8 +377,6 @@
     <destroy name="B-5T" />
     <destroy name="B-8U" />
     <destroy name="Atlantis I" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -561,8 +559,6 @@
     <destroy name="B-3D" />
     <destroy name="RS-00" />
     <destroy name="Atlantis II" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -717,8 +713,6 @@
     <destroy name="B-7Y" />
     <destroy name="B-1A" />
     <destroy name="Atlantis III" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -902,8 +896,6 @@
     <destroy name="ATL-239" />
     <destroy name="ATL-322" />
     <destroy name="Atlantis IV" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1031,8 +1023,6 @@
     <destroy name="WP1" />
     <destroy name="WP3" />
     <destroy name="Atlantis V" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1380,8 +1370,6 @@
     <destroy name="Leon" />
     <destroy name="DS-11" />
     <destroy name="Atlantis VI" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1806,8 +1794,6 @@
     <destroy name="M-668" />
     <destroy name="Titan Gate" />
     <destroy name="Atlantis VII" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2053,8 +2039,6 @@
     <destroy name="WP-09" />
     <destroy name="TSAF Greyson" />
     <destroy name="Atlantis VIII" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2267,8 +2251,6 @@
     <destroy name="WP-415" />
     <destroy name="DS-91" />
     <destroy name="Atlantis IX" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2418,8 +2400,6 @@
     <destroy name="WP-150" />
     <destroy name="WP-213" />
     <destroy name="Atlantis X" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2585,8 +2565,6 @@
     <destroy name="Esperon" />
     <destroy name="Castillon" />
     <destroy name="Atlantis XI" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -2822,8 +2800,6 @@
     <destroy name="Dalenger Propulsion" />
     <destroy name="Yuki Luxury Shuttles" />
     <destroy name="Atlantis XII" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -3035,8 +3011,6 @@
     <destroy name="Carthen" />
     <destroy name="RS-26X" />
     <destroy name="Atlantis XIII" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -3415,8 +3389,6 @@
     <destroy name="Victor Refinery" />
     <destroy name="Point Nori" />
     <destroy name="Atlantis XIV" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -3582,8 +3554,6 @@
       <event name="Destroy Sector Entities">
     <if_variable name="Atlantis System" comparator="EQUALS" value="3.0" />
     <destroy name="Atlantis XV" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -3929,8 +3899,6 @@
     <destroy name="M-865" />
     <destroy name="Breath Easy Inc" />
     <destroy name="Atlantis XVI" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -4123,8 +4091,6 @@
     <destroy name="SY-235" />
     <destroy name="Korczynski Enterprises" />
     <destroy name="Atlantis XVII" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -4479,8 +4445,6 @@
     <destroy name="Arietis Gate" />
     <destroy name="Seer Entertainment Systems" />
     <destroy name="Atlantis XVIII" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -4657,8 +4621,6 @@
     <destroy name="M-028" />
     <destroy name="Bidderlyn Heavy Engineering" />
     <destroy name="Atlantis XIX" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -4757,10 +4719,14 @@
         <destroy name="Trueson Instruments" />
     <destroy name="RS-21" />
     <destroy name="Atlantis XX" />
-    <set_variable name="Atlantis System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Atlantis System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Atlantis System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>

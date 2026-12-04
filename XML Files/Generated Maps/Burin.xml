@@ -351,8 +351,6 @@
     <destroy name="Turbulent Flow" />
     <destroy name="Buoyant Mission" />
     <destroy name="Burin I" />
-    <set_variable name="Burin System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -667,8 +665,6 @@
     <destroy name="Stream" />
     <destroy name="Flow" />
     <destroy name="Burin II" />
-    <set_variable name="Burin System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1147,8 +1143,6 @@
     <destroy name="Da'Riln Gate" />
     <destroy name="Staggering Flow" />
     <destroy name="Burin III" />
-    <set_variable name="Burin System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1378,8 +1372,6 @@
     <destroy name="Riptide Mission" />
     <destroy name="Backwash Mission" />
     <destroy name="Burin IV" />
-    <set_variable name="Burin System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1540,8 +1532,6 @@
     <destroy name="Fluctuating Mission" />
     <destroy name="The Upwelling" />
     <destroy name="Burin V" />
-    <set_variable name="Burin System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1844,8 +1834,6 @@
         <destroy name="Flow Control" />
     <destroy name="Athorn Gate" />
     <destroy name="Burin VI" />
-    <set_variable name="Burin System" value="System" integer="yes" />
-    <set_variable name="Sector Entities" value="0.0" />
     
   </event>
 
@@ -1875,6 +1863,12 @@
   </event>
 
 
+
+    <event name="Finalize Destroying Sector Entities">
+    <if_variable name="Burin System" comparator="EQUALS" value="3.0" />
+    <set_variable name="Burin System" value="System" integer="yes" />
+    <set_variable name="Sector Entities" value="0.0" />
+  </event>
 
 
 

@@ -173,8 +173,14 @@
     <destroy name="{{ entity }}" />
     {% endfor %}
     <destroy name="{{ system }} {{ util.romanNumerals[sector]}}" />
+    
+  </event>
+{% endmacro %}
+
+{% macro destroyFinalizerEvent(system) %}
+  <event name="Finalize Destroying Sector Entities">
+    <if_variable name="{{ system }} System" comparator="EQUALS" value="3.0" />
     <set_variable name="{{ system }} System" value="System" integer="yes" />
     <set_variable name="Sector Entities" value="0.0" />
-    
   </event>
 {% endmacro %}
